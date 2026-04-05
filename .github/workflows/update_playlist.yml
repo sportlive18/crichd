@@ -39,6 +39,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto update playlist: ${{ github.run_id }}"
-          file_pattern: 'siamcdnplaylist.m3u' # Ensure your filename is correct
+          file_pattern: 'playlist.m3u' # Ensure your filename is correct
           skip_dirty_check: false    # Do not push if there are no changes to the file
           commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
