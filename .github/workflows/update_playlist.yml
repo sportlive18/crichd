@@ -1,0 +1,44 @@
+name: Update M3U Playlist
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'  # Command to run every 30 minutes
+  workflow_dispatch:      # Option to run manually
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10   # Increased timeout duration
+
+    permissions:
+      contents: write     # Permission to push files
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # Fetch the whole history
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run script with enhanced logging
+        run: |
+          python create_playlist.py
+        env:
+          PYTHONUNBUFFERED: 1
+
+      - name: Commit and Push changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto update playlist: ${{ github.run_id }}"
+          file_pattern: 'siamcdnplaylist.m3u' # Ensure your filename is correct
+          skip_dirty_check: false    # Do not push if there are no changes to the file
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>

@@ -1,0 +1,1063 @@
+#EXTM3U x-tvg-url="https://github.com/epgshare01/share/raw/master/epg_ripper_ALL_SOURCES1.xml.gz"
+#EXTINF:-1 tvg-id="us" tvg-name="Astro Cricket" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/astro-cricket.webp",Astro Cricket
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-astro-cricket/playlist.m3u8?token=640fb6e344c9144a062a82809ff6da58d0b58447f99a18fb19e9de49f3e8a05c.1775368706.86d0aa6d0ca2b8e58ff68e319b641f68.8484f82de48742a75cfd03be44fd5555.d96145cd3ed2247dcdf79ea18ab8e4cc&signature=90fa5efb733343314392aab001c943d27a919f98421538536233b9977abef3e4
+#EXTINF:-1 tvg-id="us" tvg-name="Astro Football" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/astro-football.webp",Astro Football
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-astro-football/playlist.m3u8?token=40047e12e344385cd1184284d6b20dc85bc636074b596375e0790bd6ba4e92cf.1775368706.12401b0cc6efe09a48e7ed1c137d5e8a.941f63618175ba2f6cc83bd5f664315c.b00c65c62c82bb129723290cef6fcdf9&signature=0e3e56bb8581234e134e1e3434c01839c744a595a0e02c990da407aebdf654b2
+#EXTINF:-1 tvg-id="us" tvg-name="Astro Premier League" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/astro-premier-league.webp",Astro Premier League
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-astro-premier-league/playlist.m3u8?token=23e18cf5bad6643a4ee41148ad62fd57c904f3630dc83ab7e447698d3f120b99.1775368707.b46e48d4db0b1ce323e545b3cb9cd1f8.3a0167ed8ed2274389b88194faea52b8.454521add6917f26fd82f235ee3340e1&signature=e2cb5b1bdf3a1a2248746e47cd43a8bf2dd1a00782daaf0ee7d601d1d23ae172
+#EXTINF:-1 tvg-id="us" tvg-name="Astro Premier League 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/astro-premier-league-2.webp",Astro Premier League 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-astro-premier-league-2/playlist.m3u8?token=1b7b8da39ee753fe22f3924bd6c81b4cc84eba7f5e83d56c8b835617f514581c.1775368707.eb3258fcc0995350f9a106faee81a9f7.be50a8d8e37f0aeb2b244c2340e1ddd8.57aebca61167a4f80f938edc1a3b4854&signature=3c1dd550368a49a6e88efe298f262e30b94555ac7d37ed88284ecfc0bd1ddb7c
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports.webp",beIN SPORTS
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports/playlist.m3u8?token=3cb5e8b4493640bcb6a4670b307cc850c13c9405a088c0e8176e02928de99a19.1775368708.74d9c03890afa77d73279f0a80263e2d.5db551eabe5c65b8369d00fdf282a6de.a161e0e377a35b9d75b6be9c089dd4eb&signature=b53dbb4595ecc670f12f23d8135b4b4dbc2140d44f7cd342e83e4c8a335090c6
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports-1.svg",beIN SPORTS 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports-1/playlist.m3u8?token=f3abbf16982100e3fb18eecb96f68903ce81eeaecce79093e346529cb4288fcd.1775368708.1104943480aca569ff6cc9a093ac85ca.668cfbdf60803452a493a46fa6a26ecb.7b79e0d8c6ded441ec3a7aa44648f9f5&signature=d2227da8e331ecafd7df9e045d29f29e5afb6bd63b095049b9e471a91184df8c
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports-2.svg",beIN SPORTS 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports-2/playlist.m3u8?token=d0784ed8c9f2c29713dbed189cc92d3f578308ac5fe9f6d32bfa4e3b61fbde85.1775368709.7c67a2cbe0fa8934e82f86eeb343b78f.5c95c4406d2305f388009a3fe6c7f505.a7246d2cfd5757ef9b6fc088c523a419&signature=4c1d3b1a5d45f8be0f45ecd09a2b703e2059535a31e518d2fd4973b3454f4ec8
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports-3.svg",beIN SPORTS 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports-3/playlist.m3u8?token=24b9beef6407f728ea74927eb9a1dcc0680d782d856b2f0b8a8bd26efdfaa665.1775368709.5b66de52b45fb416a0c23955a93fa2a0.81ffd341737eb3f15e15b30f29df9f29.741a98bb5a648f04fd3394da72af0b44&signature=eab49e0fbc5d4501aa4e358eca46772a96a4d4dd92b11ffd2eee83c8b149d7f9
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS MENA 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports-1.svg",beIN SPORTS MENA 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports-mena-1/playlist.m3u8?token=e3369ca830587ee9949fccde321841dbc25b551c57eafc1a894d4c740c95e0df.1775368709.18185ae9f225ed356d8604b6972a6ce7.b12dc4b4a46c024cafa5b0840908d057.a9ddc909746e3dd1181fa1d90722229c&signature=f5628d5a0c350922ce2bc7dcd3683f7987ff8d393085e6ba5030cce4d171f361
+#EXTINF:-1 tvg-id="us" tvg-name="beIN SPORTS MENA 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/bein-sports-2.svg",beIN SPORTS MENA 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-bein-sports-mena-2/playlist.m3u8?token=da919d376c43668c87d3565ab8e73337cb5c920c8082c6c2a56c546b95d3af27.1775368710.db7876932a0f18fd152c9b68769d2bf1.7c4f58cd3adda2d1829e1caa7b4f807b.72164ee8eb94ec94ceec768dd6dfd85c&signature=51f8e556885353676642d719f713c94a5284b24f6c4812b7afae44d737834226
+#EXTINF:-1 tvg-id="us" tvg-name="CBS Sports Golazo" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/cbs-sports-golazo.webp",CBS Sports Golazo
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-cbs-sports-golazo/playlist.m3u8?token=328b58b46689a5a384a61a3a37c2cde6b9f4a94da1c8339905364b9cba227888.1775368710.5d7e9b1602aab3c9f3bb42cf454f4168.2cc3fd8f586f4cd414044f3f98a8fd31.6899faf5da98e09e1daceaec98fc0256&signature=30dcbf88649c18c82963fa0e7f4dcd28b981f5254a1ea7f80b08c461fc0f0752
+#EXTINF:-1 tvg-id="us" tvg-name="CBS Sports Network" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/cbs-sports-network.svg",CBS Sports Network
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-cbs-sports-network/playlist.m3u8?token=1ec76655b4e876f370550d295b5b816c3e2070f97348b261bcd39de1d548419d.1775368711.33dffb1cc6caed9071b29937b2a1a83a.f1ece98502889cc668764da13e4da9f6.ace996380b3fba82037768a5b5a144df&signature=a13ccea1d1654e884b439b050846480de3ad2007f822f38b3195e53e5c27482f
+#EXTINF:-1 tvg-id="us" tvg-name="ESPN" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/espn.svg",ESPN
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-espn/playlist.m3u8?token=37661d49160f9be800948f539687fb77d1bb98d2dad3745b571977b5d9c84f43.1775368711.5930ed70079f00df173e1c6ddc087501.137e8643062d19b3f9a1ca46dbf36a25.5124a45d5dea21b7d0663f878bbd35d4&signature=d8eb7ea4da34ec7f6752ecd267c2b40b9d1bc7fa0f86f0d514ad692ec0f81322
+#EXTINF:-1 tvg-id="us" tvg-name="ESPN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/espn-2.svg",ESPN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-espn-2/playlist.m3u8?token=834b50e8aba5de02bb9288e7146f2bc09d6e87f39d16362a5570bdbdd356ad61.1775368712.3434f79788848d7ab3c9d1e6eb3bc89e.f3746f114cf12ca44e0a72b0d7a7faf3.e446f07e1bf447b8cc2589f3a7a8a70c&signature=0e428de56199059d6bca574b9e07db59fa34341faaa1bc44157e0f002003c47c
+#EXTINF:-1 tvg-id="us" tvg-name="ESPN Deportes" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/espn-deportes.png",ESPN Deportes
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-espn-deportes/playlist.m3u8?token=dafa376630df33d585598eb1e77293f91ed7f67b7359517f8acc05408e653fe8.1775368712.fe09b1289e081aedeccb6e3062ba6934.be82a6a839fb60c7bdd2ec62b300c9fa.cf75924689d08e65f8593822e5f92471&signature=1ac30646bc0fca5fb72fc6dcb310ca95ac87afd35458ec2c731b809d26dfc983
+#EXTINF:-1 tvg-id="us" tvg-name="ESPN News" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/espn-news.svg",ESPN News
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-espn-news/playlist.m3u8?token=393adf0c75e03d4a2b74a5797342604b70704ec60bcae3fd779d5e5fc14d6de4.1775368713.9232edb6e189fc8974ca4f1d8c89f703.e7a5c8558db497e7baeca20f82f5e147.9cb2e901c6a14b288440d14d64d15c0a&signature=94002ebd6c81ccb77beaca680c9be3013af8bf2afee758dee841e68f10aba801
+#EXTINF:-1 tvg-id="us" tvg-name="ESPN U" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/espn-u.svg",ESPN U
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-espn-u/playlist.m3u8?token=97896f84ccdb2feb3706f2203a0500238aa3e05d8ba256effa266381eaadcf7c.1775368713.e3c073142243d6b499a38fb7397a57b6.22496e0e3bcc4953b6b96c161bdf6743.f93b165487e6b68aa2bdab895aed65d8&signature=871b41a8f2a6980a2d4798f5ef77c3174219ecb72185b35fb503c60550c97306
+#EXTINF:-1 tvg-id="us" tvg-name="FOX Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/fox-sport-1.svg",FOX Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-fox-sports-1/playlist.m3u8?token=debce0b308b39fc6745e3d78fee17fcb7cca3f20e0d9f21b6f73646c666de14c.1775368714.2526a75da182a00351c794a49df77c60.ab3d8efa34b950d5f6d2af72330707b6.9daacd1140041c58ee61e48f4f213f1e&signature=9a53dedc58d0ca3c13eb93cbbc34c43901a98dfad304439dd646d79dc329b514
+#EXTINF:-1 tvg-id="us" tvg-name="FOX Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/fox-sport-2.svg",FOX Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-fox-sports-2/playlist.m3u8?token=de8b1715055c942243293d1f0d5c49b95fe351606b8302cfc96a3cb685a2d679.1775368714.0d2ccf3961ce5cc651ccb5cd7a93de11.30009363b0d76ead9ed585fdee003571.26cf46b21009188553d309d91bfe928a&signature=b6b6b517d0a6aa8a86fdd97b76467ec4c13b35f22cd1b4d6f2544fbf26fab812
+#EXTINF:-1 tvg-id="us" tvg-name="Willow Cricket" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/willow-cricket-1.svg",Willow Cricket
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-willow-cricket/playlist.m3u8?token=86f5beb73e3bb84080858098a80f7872a768f8668b1582ba50532cd285c6f065.1775368715.f148818460f72c0e37b4fd290b0ecabd.d549ca90a22b5fb60b2b301f2f633373.1a8cdd80e53a754f7072646e9b71b89a&signature=0e27b1b7bea4e321c6905e6d12b6c835d90a5e4cff3dec684163404d5f77bbfa
+#EXTINF:-1 tvg-id="us" tvg-name="WWE" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-states/wwe.svg",WWE
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/us-wwe/playlist.m3u8?token=ba44f867474ec264aff6301208dc46c465264aedeea0915102ad4186b68fc5d2.1775368715.81bd1d12fd8e57018d12b241cc7b8b67.8c5e6ef7aace0e651ae8ef27d44b517a.f6aca5700b296373f5a7ec4e80283f76&signature=f55bb355f9502aefb2819ddc72c560b3c45b741eb0ec0161b1988e4c252c560c
+#EXTINF:-1 tvg-id="gb" tvg-name="DAZN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/dazn-1.png",DAZN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-dazn-1/playlist.m3u8?token=90a10df68c52d6cb971eaeb17c236bddbef01527e22d77667e65b62991e7a971.1775368716.bea4cddce7339dff6618a1aa5f93fe50.7d1f9c80954302db3cbd52f15f509b39.5d6e5bc78661cbfea20ba12215e07b91&signature=3a00484526fc4b061210632b09bd2589d60951cabefb99299e4b4f1129b59674
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-1.png",Hub Premier 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-1/playlist.m3u8?token=01aa310281874d1d98d5dfceea5ea2b6ce3e8646adc58d2c43d4b2a34e941584.1775368716.bfcf76e74b154ca1f9b12fd14a77782f.1418b75b901276f9e0510b134f20cd99.4620da4232f3ca092a50d7010fa3944e&signature=3a57c0e912c61adba6792fd8919e9b626a9c30cc01788fa4ed39ebaf2416453f
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-2.png",Hub Premier 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-2/playlist.m3u8?token=06e45da56639fd18dcd974a50399f3f3ee712945f45312554312466827bf3684.1775368717.7d308b74baa23a26922705440cc98379.1fd6a1c876c3b98d3f80af6511f113cd.0b9579ae518655c7a7b07b0289679cac&signature=b6708761931fad50ce771f91469450a591f5a96935594c23ad5f8ac7a50c9fa1
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-3.png",Hub Premier 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-3/playlist.m3u8?token=1d2651ead1db6b62f5c229639cbc573236d8a8ffbe1572c0fe25c3d7f785f9a1.1775368717.e0be13489b43f059edccfb662c671c4f.b03ceaeb2cf5a146700111bfa4207a0c.7bd01f91a0cd1c37016fd8cb7ddb2691&signature=66efa4f0c5207e66303e9ec2a419a6bfdf40ec9e7f0ec9b27697ea3daa674af1
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-4.png",Hub Premier 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-4/playlist.m3u8?token=778119fd31068c84eb5c9fd7a287ba392a7faf08f23cfc0afb6f808ee13b94b2.1775368718.a71478e76997c2c38b8aa4c8c1022981.1e5bd048cf344a04d8938e95dd983846.0afefcb10c6b6a57233cef7a103052a0&signature=ccac4eb54dab60e868ca0f0d180a4fee52214368858e790464137a0b63cd7a4e
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-5.png",Hub Premier 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-5/playlist.m3u8?token=2bec9f64f4d0f1800d2ac5b2ff05b852fa35dfd6619577e6ec461a325ddd51cd.1775368718.9654d1b3dc9e1f5bc413c61f36512a3d.b5778a6bddea8608fbea17143011cc2b.44cff42b45f39572897f9848060144ae&signature=f4bb9b13b2b6498907c303232340289a3daee2282fc158ce7938c0e313824cd0
+#EXTINF:-1 tvg-id="gb" tvg-name="Hub Premier 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/hub-premier-6.png",Hub Premier 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-hub-premier-6/playlist.m3u8?token=4f33253a63913eeb7cc1d04c75a1fac5b4ecd8435a8a4c445fee149e83328026.1775368718.9782c0583947787fbadfc96cdd51147e.28ec49d1ace709b0082581dd2c4c4d1a.481a1bf68a4869bbe41876de571d791b&signature=2687a1f3153eb4473f63b3f1dadd79ba70dd7ee57ce7165a3b6cd0f80fd54bed
+#EXTINF:-1 tvg-id="gb" tvg-name="LaLiga TV" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/la-liga-tv.svg",LaLiga TV
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-laliga-tv/playlist.m3u8?token=1875018edfbe3d852c8b7350eefb2fccf8f92a708515e718eb8230188dad1610.1775368719.2e06cd3efaacd307ab9390d2cf814dcd.17ca042e4df7594cae70a04a8a2f4804.a234c642f67761c8f7fb7d2e1b0ae335&signature=ef3319233ca8ecd3ba1ba8e7c7b0b02502030d95bc31c8288dab5b12632d1c1f
+#EXTINF:-1 tvg-id="gb" tvg-name="Premier Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/premier-sports-1.svg",Premier Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-premier-sports-1/playlist.m3u8?token=04e62f21be1f1b88f5cbdec43198997c4609e43d82e7923c3802e708164bf2f9.1775368719.b726c8d4905381c7d1c4a9ff3d00a6a2.582670a8fb15d835d28357ca00440ddf.7e7d700aa070a9ab76b912e12762dc43&signature=6e3a7aa276f594fd6149df5926239563f09ca55c3b6c7135c616e494b2f06881
+#EXTINF:-1 tvg-id="gb" tvg-name="Premier Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/premier-sports-2.svg",Premier Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-premier-sports-2/playlist.m3u8?token=d8b38c1cd20bfd85ccb69ac4d42a36e9728a95e3cf7f43cb687ef83501b6f40b.1775368720.56db605090a05d90aa0f8cb186c9095f.3bfe845aa46ffb5ec9a8b83a64ce5f1f.18d1c48513f2a3956c5fd4799f06c7ef&signature=87354899e70356d0f6a836c2775978f90a9a14c8489a5f70ff6cf990d9103a5f
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Action" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-action.svg",Sky Sports Action
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-action/playlist.m3u8?token=c64c9e9a18116672db0305c77a39d4adaebf576c7e177d060dbe81a1b6ddfc0a.1775368720.99e79de9ff7d5690900273c27342166e.5f3bfc0362bde869df7a1db781884a44.14bf3f6df0d3bfb3527887ff67fc862b&signature=8d3c5d00fef98b964083209e6dd16c40319939e3af8031a526226e71091a9b2f
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Arena" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-arena.svg",Sky Sports Arena
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-arena/playlist.m3u8?token=58faad8c3cf27a75eba28caf3e7016b0846e0a0e6c9e6cd5c84d221fa52f3d1e.1775368721.226e68bf9717fb8b285d9acb6338aa37.7e4e574e996b27048d3180194c60d66b.3f1b2a90203a3565f943fe769c1e0b88&signature=1d54fe8adb182df9724a0503ac6196a604a8bbbf27e61a168c5ef847679f1dc2
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Cricket" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-cricket.svg",Sky Sports Cricket
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-cricket/playlist.m3u8?token=73f9548559e77b5a9cc7266721df3fd3e74297b5a3b41a8142c473a1f0c95d70.1775368721.c76b2725304d1632d4b3df0c4968b120.9387ee3c70895f07153a126d9636696d.e015e8a352a5cf0debd4e5bd17f8050b&signature=989fd8eef58cbe3744e3377f2f9cffe84507b339d64b2281ae563baa51eb7d3a
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports F1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-f1.svg",Sky Sports F1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-f1/playlist.m3u8?token=cb525748227977153734ac13d0a42eae31acbd695851927f7234de305a566c98.1775368722.d9367fb66b2f5b7cbf3c612250754389.8a55642c69d511a0244a4a9572de4f90.9c5714bf17d0f39210fa64f714356887&signature=884d512094ad26d15b572ce6e45faed97d32a8f6776931bf3aaea0a41c556040
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Football" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-football.svg",Sky Sports Football
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-football/playlist.m3u8?token=5152034a68664730db83a949521d5b81da9b9e733ff760508997e2d7b7b1c0da.1775368722.27366ac1160013a1c4a6daef2a71c396.51ab436e153885c4486684b1a2904779.24a78386ae000261283d72d8ec8611e0&signature=e726dcd749094f048344229bce2662c6ffc01a05828afe21f20762b8c12bb98f
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Golf" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-golf.svg",Sky Sports Golf
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-golf/playlist.m3u8?token=273e2acd96223919cddb31bb0550c4e3158d61c0bde3c4040d3bd7cb19580a35.1775368723.3c099ffc03033e4474ba8aa7d09f31ff.7ddfcc73ffe0a9028818bb518237903b.61fab7f9513fe6e5cb209b0fc62dd878&signature=941e4f322ccb62441183a1a97bdfdee97c0fe757ea7dbbaf9e90f0c3920f510c
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Main Event" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-main-event.svg",Sky Sports Main Event
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-main-event/playlist.m3u8?token=c1e4e58a9031cb2329ade42b441346061a567b1b73f3e0b4586e30d925accf3d.1775368723.cc1e5c5db30cc2217fbec3eec4ab3ead.2396b92dc6aee40e86ad0f2890706d82.989dcc4c29332363a76234bf2892fa88&signature=98d8f3c6cb369dc3b60ea6493d4ba6e4bd40561e5974f1d9d2856da1282c5a08
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Mix" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-mix.svg",Sky Sports Mix
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-mix/playlist.m3u8?token=89dd836ec49170835d0abb5fcd43945c8792dbcb5173066e9fb0c2b721eca9dd.1775368723.e3a90f46ee4dadfeb9401aa50059377b.9bd3f100f2f15382aadf3838e4a109af.896c2135a96abdf56eec113681b84f31&signature=03459f5696598638d327003741ecc0ea0b78631f0045bf4c3426b483894f082c
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Premier League" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-premier-league.webp",Sky Sports Premier League
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-premier-league/playlist.m3u8?token=22ac7e65691317c4e03c630bd860d4cce38cf5538b762400595fdb34c61c9e86.1775368724.b04ad7e8699c2d190c67e174996c01fc.d38b16efb324c38cca72b8f8fe249916.3b985e1c4a10022aac027cae71e76583&signature=d4119911190fa5c22384b5ffe84a38314fbcaa647e27a940ccd79d167886d69f
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Racing" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-racing.svg",Sky Sports Racing
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-racing/playlist.m3u8?token=1d8b3aec63780d76fe39feee7a72ec629e4dd55ea5f57822e4f75d6d4c7324e7.1775368725.c478525f803c9b62aded77cdaf0c563a.fb56839672fc744c67565bafba5c3cf5.46fc205e1521d8f46941e38bf4d259f1&signature=21e6e1303a645ad9e71c9bd3d89eed036cb99a3318681ca852d8ffc332b3eb79
+#EXTINF:-1 tvg-id="gb" tvg-name="Sky Sports Tennis" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/sky-sport-tennis.svg",Sky Sports Tennis
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-sky-sports-tennis/playlist.m3u8?token=f54620140a31b23e9c0f6896e07c01e76b36643fd0becf92e0b70ec29e612b7c.1775368725.de8bf4797cd9d1e5ca230dafa8b4c873.9eceb91b8a1b01e1b101135ad9b9c2f9.d850f50573fe9f85feb83755577959d1&signature=6f26fa6c03522a1789a5a1e6132ed69b43ecc77e4bda4f2e7aeee2958c753cb3
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-1.png",TNT Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-1/playlist.m3u8?token=be52700d072c32d345649da6d791c4449c5ad69fd867506253e9b27dee3d5426.1775368726.28d0ea9500eb728e7c326774a5ec9adf.0f02d720d1ffa44dfeaaf54f293c3fff.94ff2a05c1430ca46bd2a822655f3992&signature=547dd27456e807da3e8a4db639f8dbf89d93a649bbcfe53c674f83005e37f64d
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-2.png",TNT Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-2/playlist.m3u8?token=a907fbdabd2c307c875d6984c6874ceb9d1a73ed2ea9bab2ad5c02af2381713e.1775368726.61dd836c30b7e3e0d1dc9abd5c1cad38.a8ced5101ec1ac9b0f50d79e708d3029.6dc49529848de6e0570e8298423fc8c1&signature=213d5f0ee21322d516866ed34f2e3760d7d205153a8f881bcdacc479623184cf
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-3.png",TNT Sports 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-3/playlist.m3u8?token=27c38238a0e401db54df4cc44872d56e010c9624570877d7f877777a6a1f81a1.1775368727.a182ca680828804874f78668d5484eb6.f97c4fe6658878c15ad8da6eae659a72.7ca78bd015a8f37dc92141fa3783cdf1&signature=e0236bbc2ffb66d3b35ac60594aeb4f7aa3e010f3989af2906fdef97858a3888
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-4.png",TNT Sports 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-4/playlist.m3u8?token=a9274cabbf4584b989397fd575d74d00c68c538d42d9d2452bb8098d8de224ce.1775368727.7d3a541800127862106f453f47ef9143.c99e53096e4a0523f3f70c1dcbaeabd3.673a34492348144d8d6caad6cf38a204&signature=4671d5904c908187007c69468c83ce5b4c434af1ccec1237035eac1a959cb908
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-5.png",TNT Sports 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-5/playlist.m3u8?token=58e013b8fc6883e677b9212194fe7641691cc711c034fef37f37c5a4cfbd0fc7.1775368727.b0d3e1f5dc6f49e3250d16ef5e97fbe7.1350fea13f5ba280d8a8a40427b221cd.4f578d02f1170410992e1d5d262cf4f9&signature=3325b748d49434cd9137146fb605ddfcce5295d6cd68e8de27afbdd8852a4074
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-6.png",TNT Sports 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-6/playlist.m3u8?token=92ee04f33c55fedf302b831e61c3892ecff4da9f12e24a21c7b943fa9cb9fcbf.1775368728.f138f7094a7f4fb358ad58f40d3688bc.b03b0f13749b9bffc6c7f2a2a1dad143.f9922cd9411e634df958b690190bfef0&signature=956679e118d34cc161df223c929f7221993c2b25b0d17e16a20c4c4a6df9df9e
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-7.png",TNT Sports 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-7/playlist.m3u8?token=29f853412173f40108d08498b20adc59d3136a86e46b37060410726b6c8a0ed9.1775368728.6ec812329729493068499a1697b9fa43.aa0469482a33a21bc43b53fd9dbdbb9b.80ee7c569c9e5ca2b5b80b381d707e13&signature=35811f2966cceb38851998bcbc24f14806600dd3ff999c3fa23b2c4152942ed3
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-8.png",TNT Sports 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-8/playlist.m3u8?token=d81f62c1129d3f8f5beed1d3a72eb74f9dc8d156fde232edb2513bbd34d0cad7.1775368729.ecd1e88d1b22ae7716d9ba3cc8db0788.e9fd1be613bcbd151a79ae06cce1c445.1d94adaa568d4145db3eee9b7c42b85f&signature=be42075cc7b4c2accf3bf165a3a467d35121d248ff6125019455d56a071cb174
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-9.png",TNT Sports 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-9/playlist.m3u8?token=4986ce3181667daba0150c42ebd165ec410b5237fed8e287c4ab07e7f52f076b.1775368729.4a44ed5e7c980bdb0e79e15c2093c21e.13b0cf5675d771c81b0238d93b3810f8.ad5f2040e92589acf87db4ef6fe3ec61&signature=62aca3d8a9cc15b81a85d6acbae33eacc1c2d0cd28a04943766c6690efd7d9fc
+#EXTINF:-1 tvg-id="gb" tvg-name="TNT Sports 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/tnt-sport-10.png",TNT Sports 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-tnt-sports-10/playlist.m3u8?token=3dec5fbfda8b8fede22fd9c7c338cd25a17f38ea6fd39b0697ac6e6ae40455e4.1775368730.f5268c7852a75eff609e5ca85d8ccd1f.28fec0e54b1babe67601c17a74340886.b8da44e8ff1d0b85f287eb8b2f3e9145&signature=9558b75f414f311bedbb2501b48a46152c711cfa21b63594ef283530dafa7d7d
+#EXTINF:-1 tvg-id="gb" tvg-name="Viaplay Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/viaplay-sports-1.png",Viaplay Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-viaplay-sports-1/playlist.m3u8?token=fcded9a9547f4fdccd3c48d53c138a1b57ef7652f978467e33296ec4238429af.1775368730.fbc7ba6c501de7e2c25bf2311b4dcd92.59150d645dab6ed6e68d4c8a683e6719.ed4535e7e5bb554bd768648b973cea9d&signature=f2504455f64fb291517b74b8b7c22a519ef95be8514cc2e4ea32ea304d816588
+#EXTINF:-1 tvg-id="gb" tvg-name="Viaplay Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/united-kingdom/viaplay-sports-2.png",Viaplay Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gb-viaplay-sports-2/playlist.m3u8?token=c4f7bbfe43c0806ed5353bdfe209e02bc6afff6857e8f5b1179aca00b428a958.1775368731.a0e0af669d944f3119fe0e25fa09c4b2.3ee7811e28f1166a18d60fb412cb82ba.a689ff546307532ad4cb1c27f2ae2452&signature=7296c1d0ed2aa07eed149ea83010415ad4fe8e8ba0c346e90962bb09b62ed620
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-2/playlist.m3u8?token=ed38e05bbf952073d2af86b9bc152c9907c5fc4331fe9bf179b9cd7b3b4b6fc2.1775368731.b9b478490b8a874edb6d380a73e4204f.42cbf35404ba5838f44a480bc1b80377.33d216d64a352e12a2e118d0271955d0&signature=dcba20bc7b0912cb3bba0031a79194ca643fb558777d46babc8da56cddc9d496
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-3/playlist.m3u8?token=f414714e86cc05f12d4fd8983bbb3c59db92ce21622e596bc09285f1605d9c56.1775368732.4a0e831d01c29ca6835535790b0b15cc.b5c095f449d4642f538f777b4a6ec620.a2bfc11734ed1a698c09f3f800a5a304&signature=7c9a0106196fa7791a0e06c1d1209c705582656ba85df99f4ec48d0c1c9d9d84
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-4/playlist.m3u8?token=1a8b8207d8fb6f4775505ff8b1738a92d129158943c6de1385a53f2406256aa7.1775368732.5bbd80ef222b7aaf03043e863971c4c2.06782fdc7f1bf87f28261ef1a7ee14a8.628cf44302a1e5c9c7e794dc1582d79e&signature=f434140d772f4de9809703ff2a26221453b34ee34dbf52fe8909690140ca5bed
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-5/playlist.m3u8?token=2f2b009f393a9433941bbd88fd7aab97d05751c141e1d77baaee2026035b7934.1775368733.5797456b5a929ab079d266d9de57cc2f.973ab5f94e21252d8f6775cc9d1ef426.e13c7c895aa498a8f2603d602c7ca61b&signature=ea4373f4dc41044897bf612adb88a220a0e926bbef9f7f7d6179b8714429e2d8
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-6/playlist.m3u8?token=dbe36fa74da0323b97d4af73ad0f1d1927696538ae957f3caf0ad4216800716f.1775368733.c762ad45d7c3dbac662c40a3c4d7f272.97d91bcf3ea3c86358ec153257424fac.91e210697ec45c762500697a73c6fa45&signature=6faa3bb2a4f26f559ec99211864102e94803173291f0d2fd07de92e88cd8f87f
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-7/playlist.m3u8?token=2b3063a2398d1e0151c82f1ae8e6eec6debede501f15180c7ec765034e290a5b.1775368733.06ea7599b8dc61b1e5dd5b295a5d1a77.6a202e5d97a6c43cbc7ca84f9cf530ba.cc02b8dcc8a72fe0f095422fe3d37321&signature=589dd51e80e55691252d904b6c9a38a009ec1cd0cd15b71e4e0fc7335809c8ce
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-8/playlist.m3u8?token=419a9936174a7ce9cc7b69b173fc73e4ac22a78d57c30278adbd2f806e99670e.1775368734.34e86e4c97f0389782b5440c83ba4e1c.52f190cd6b726a33a0ec2d786afe2a20.4263e692f60fb6e8fd3eb41c2b694a52&signature=91ab6cad03e71914e421561b1e0e2b21bfc466ebe5331c46fe7bc9c83fdc3aad
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-9/playlist.m3u8?token=9eab7084b25490d3985f5e9b1f3f43096cec68edfa4dc2edc584bf11ed59597c.1775368734.dac419503218b6e04669d12c54b4faf4.ef8b81832349dcd682fbf56cd4ce02c6.965a4aabd3173f4fc2d656838c8ef940&signature=c3471af1c6d9f9e863466487fa3b21d175581e1278f6abca49d60c3644b6a87f
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-10/playlist.m3u8?token=3841cb3325315b6a95d8d60d31ffdf352868453119d69e43f8b1a486391853aa.1775368735.3af663ccd7c176980b6a9c41a088ac84.08b62fdd62a92506e63923e0545f9467.32957e698270016f7dd68c141805c5f0&signature=0fa9623febbf9777fa3ca51db538e8440bc0a71459a6efb5b01b2e4750227818
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 11" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 11
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-11/playlist.m3u8?token=68d4b68fd4fd2e62ea52077045e47431030956a61bfe406bdc3a2f0b5e85d03e.1775368735.9e8d0dc837147dc411a8cbb43c4786e2.bfe284e1f06d6ee9ce05af4015d74b8a.b82bdbd813450ed114060bec13522833&signature=ae3c7472e52e82545691efcd015e36b8f87f067b8a900f60d4d939bd6a790eae
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 12" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 12
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-12/playlist.m3u8?token=2bf0b507f4dc4e8b84ac03b13bcd40fdad1405079e60a1ccd5662ca24e229909.1775368736.1b2faad30493b03d9b05073b583cf60a.61ea0b14ebe9f7c0b2f73870148b4d41.bc41e6bd9a0b551d4d3f55ef6c6e4cba&signature=b3e322603ddad86739841652b7fcc9bc0d45340c84469a0e3b1ed40beb5189db
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 13" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 13
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-13/playlist.m3u8?token=9852e186af43c280c96643aaf84b1a049b414eace1a3d3d12b87518c7afbba5b.1775368736.4cfcfb0a4f8765eddc89994ba49bebfb.c9e8098ef63afe0123f98e4c1c860554.87deefcb054f661af6cbf9e31eaad0c0&signature=57a938ff0c4ba9f260520cdc172845e6e5ab8224d6943ada5a57c226c58b5b76
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 14" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 14
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-14/playlist.m3u8?token=a9e344a7376ad9e534580ab50ff13e8e33c22a22862e0665da4948cfe7cdd2c1.1775368737.5c71c371577806309dec4e4ecd051815.ba47968ea07f5c36ab737f1cb9739e5d.daf79c1b8d5abd95189a5071a69284c5&signature=f36f8a6f595b3b87f6152e2e6edcaa7229ff75754ceb7b041a59c4ec728f633e
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 16" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 16
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-16/playlist.m3u8?token=e15db0d36f49ba9b48dcd383200fcf7544cb0fae5b3dee496f9f84f75ad8a9c8.1775368737.4097744cc3f55d1f015a104e032b0e3f.f06ad910e180613cc81fd646d89d5fbf.44b5f062d4e75a2d88bf347561eb6f22&signature=be38f8795ff18f4787d694ffb0d0933a6340a2f7a3e29f76f49273d0a8e2f1b9
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 17" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 17
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-17/playlist.m3u8?token=71ff09ebbb6014a61faa3c0cdddc888c6cd825b251c4b7eb28c1460feaf32162.1775368738.24d100a5ec8c8d73d4832c91ebced31d.35285a343b7d6d7e5a8fafdaebe4901b.2d1f2622467ba1b2e384fa909fb187cb&signature=1c8af4e646b3228f258808b18450efe0bb42813726fa629af62d27d68b364837
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 18" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 18
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-18/playlist.m3u8?token=7cadaf6853c36dd296d288487dd24ceef2982e1976fbc79c5477b958cabf546c.1775368738.a7c1b66067aa3ed4130d137e672cee38.811fdb65ebf4b4d1513b38fd8e81c657.e90da4fcd1835e90797bb760499f3dd6&signature=86d7104ba6a97dd19dadda063babf39fdee2a53df378aaabd58ef2108a6fb13f
+#EXTINF:-1 tvg-id="au" tvg-name="Stan Sport 19" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/australia/stan-sport.png",Stan Sport 19
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/au-stan-sport-19/playlist.m3u8?token=043871c4e6eadabb43060daea1d2eacef79809b549472f0d2997ba082ca24994.1775368738.664d4f674dc513bd8eeec5d5301e63c9.6639b99d1c5f039c85e5003a51d15bb2.eeafd20ccffbed9040568be39c2fe4b6&signature=0274659bba334592ae5e4a807be1d502cdb53e8c4702c47be522a5724e75c721
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-1.png",Sky Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-1/playlist.m3u8?token=f08ac1c211f7d1abfffafb0af6cc0ddcae037657d3813f5e3aec2f1170798dca.1775368739.1175608b1f308e23e739d8dd97bc55cb.840d1f74d9e9e93d12197139c1626c3a.be4c8abdf03bf58edfb638dd0ae49641&signature=31838a4a9a5b9110dc198370d42781d5fec5fc4a7e26c7c751d5dac9f5b3d75c
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-2.png",Sky Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-2/playlist.m3u8?token=596bae07f3537ea3ae14199b96c5cd6e3b7eaffb4cb708f64e50ba994faf7dbc.1775368739.b52fd4f212e16ea39c7f6b3c8807aa45.d6ee6438c1522c91779a23c786cce211.02d9856d19a0a18ac7fa43ca886978f6&signature=580c88d082f863d421f4e597658ab116b519729f093a13d931bae1fe524fa7f0
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-3.png",Sky Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-3/playlist.m3u8?token=f85cd6c2a92fed3495e2e1dc74c8d3bdf82265d70801c2911a1bdc03b39406f5.1775368740.6915be3bea92e1806fcead8a41731f13.f45e63d0f71b3ba472c7f71a36d54d37.756d279d78849a20421922fdc1d61bde&signature=e0ed36d51fb90fd86ffa7fe90b459d43b712d801cab48159b5ef510d69539942
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-4.png",Sky Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-4/playlist.m3u8?token=fb6dc39c8312fe9cc8bf9d6a9bfe5c176ced605ba16d9fafd73afe004a0d9a96.1775368740.6eec9783d1714bd21c986d04bdc92921.52b5375504ec5e072fcc72bb347c5fda.72588b65c06969a498ee7f3628a99c46&signature=7dd5615da8528097cd7df431fc1643990b8647e735d78a4dd9af737690f426d6
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-5.png",Sky Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-5/playlist.m3u8?token=3fe5d51758a34981cef91f5e5bf8526c8019e23475c868f972d9032f14e9fba8.1775368741.8b879680514940603d35f1a9b8d033f7.583748330ba4bedba9cbe3f0c1ca18b0.5e73afe706cc1fd3e0a99b2225deb1c2&signature=4fd83468464edb41fc2f1e3315cbdccaa5628e1efb4c373d621ce23aea6fd292
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-6.png",Sky Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-6/playlist.m3u8?token=e4b02192736b5a7d9e554be6aa018a4065c614d181739c4f25845dfcbc2d8379.1775368741.68fa5d58039d9ab939ce87b281913177.78f281d205b6aa5c32f46feab4451eef.79efab4eaef4b7eb4aa727dfe0637e78&signature=825e64df4aad7428277f965bfd326a4b95ad5f15d33c5666a5bf28e0f2576fae
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-7.png",Sky Sport 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-7/playlist.m3u8?token=6cf69a1db12e4614746fe5719d8a39220b2dc5213debdb01a98c75334000a6fd.1775368742.1ff13a05b6f00adf66acfe2901ea346a.5410515e1f17b494b0a665b3642d74e7.3b62c4b15f5c0cac3d27f21e1b30f3bf&signature=45e118afd3aa7563480a84acb8dbe2aafa3d32b8e7ed539cc24048d2571ba9c1
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-8.png",Sky Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-8/playlist.m3u8?token=820d49ab4e267cdf05585a06e9537cad51af26b9d722e015b4c4877d23d27a8a.1775368742.f0d7064f67f6dafa98d32a1f76016bc2.1548e83e912fa80b6afdc962d470d2fe.9b3c105748d20e4e58ba20d500f7bb35&signature=9abfc62918f710e4aa7ff9541a58a006d2a8e6e936c15ba01e392c9f794eb285
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-9.png",Sky Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-9/playlist.m3u8?token=ff915e9fb28dc32dc29bc9f224a223077c528d16ea54d6838f4f22a77322b19b.1775368743.8c8a6b63dfcb4632b742a3665bf3d54c.4338ce7e2ea256c16e104e0ac84e2d8e.06c0ff6857778ec74c95e3a6cad4fb1e&signature=7121205a86288dc5b3a6584b29887dcaed920b95f37d40f659c1f8cd75dcf2b6
+#EXTINF:-1 tvg-id="nz" tvg-name="Sky Sport Select" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/new-zealand/sky-sport-select.png",Sky Sport Select
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nz-sky-sport-select/playlist.m3u8?token=8332e2a8680e9c6d2df0b4862d4fbfd8aaec0422a5c0d9436d793aaf5105b607.1775368743.619e1428513f225166fba7015cfec93f.efd08f6bbf18eceff7d9ae8bf031bc82.af7fe3bbe5648449215498c85858c873&signature=9599f4d7562173f83329147df34d7e543398b22f158ad9d81dfc49422a49de5e
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Action" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-action.webp",SuperSport Action
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-action/playlist.m3u8?token=b61f20921a869678bd8b4e2bdacea681163c8cd055d3172b838134590f67bb11.1775368743.51048baf2cb965b6d6421f4febd5c33d.4ec0ebe5479fa63be2f09ff190e11a01.2489a7f9fd30be1b59ed0a78c7cb577f&signature=b8d45fa460ed611a2d40e4a84dbf54fa137802063ccc71c53dc404c79b0f8cf8
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Cricket" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-cricket.webp",SuperSport Cricket
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-cricket/playlist.m3u8?token=6b0db7651075420fcf060a25c7d7b89c7dd8212439b735536c9e2cc20f7c3841.1775368744.ce2d3663c9f81e692ef8c62641ca4a34.ad082b30e8174fc4e1141073252843d4.9900d18e4b1b37bb2de56098ac3959b4&signature=7cc6dc5e77508b2be70e29469fd22206adf7a1963603cfa391cf49ee1bfbc30e
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Football" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-football.webp",SuperSport Football
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-football/playlist.m3u8?token=59fe9d0e8b4473122df2fbb03ea932961fde7fd4e3cb21ac463358a46a77f8e6.1775368744.f72c78de614526607970d221f2a6db74.7927631c3014953e964c150488ecfab1.c1693b1caf1334ca67dab7be507f5c13&signature=2cc4978aa1637d462a78c3513ac4dfd32134a8c9f6221d57cb8f3587b966fb37
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Golf" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-golf.webp",SuperSport Golf
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-golf/playlist.m3u8?token=f41aba63f7f0f3d54f03b0d71b09e15720b22830ed7704ba02f269a267eba61b.1775368745.e6996fa84bc4fe45cbb235c52f9a4077.612fe54f97bdb7d9faecfba2866d8803.97e4aa3d3584b2331198c920f955583d&signature=bcd41076d3e5d0a85d317387399c4afa65a853bdee7933b720d1e75c2a7f8ca5
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Grandstand" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-grandstand.webp",SuperSport Grandstand
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-grandstand/playlist.m3u8?token=14dc747d3271f90968673377f68e826de54f8573e11513dd0b69399548d4f858.1775368745.7c2890f1806fe0ce43e2b5b7eb5d6943.a938cb98e96a6df77e35fd87bbcdc43d.e11a6bf5e8e488b59bc1bbd9fb3df465&signature=9a400a0e9ec1a7499b9a4be8583568ed7beb4d4bd32974a197bc774a068b7ad9
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport LaLiga" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-laliga.webp",SuperSport LaLiga
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-laliga/playlist.m3u8?token=590a883bf803bd29a3554f26eae573a8d38603e4737a6d8047b4f6af2eb5f8ce.1775368746.0ce4e84230b362baa24e9764409df88c.d30c4eca269564d8ab363589686b17a5.08e7fca83f18198a5aa1c4fe304ecfab&signature=fabc80030b61289b8cc29a0524023210369feba45731736f2c3f3a9fa678f977
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Maximo 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-maximo-1.webp",SuperSport Maximo 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-maximo-1/playlist.m3u8?token=643bf486a4657dd4b0610bd0e3b18e0763c40cc6f5904e8489c697ae31c20058.1775368746.e9fc40a18eecb4a000738df02fe0e0ed.470f7d6ae2db3e0916e428720240708f.23bc6a8f90c8347c6ccccf1f19c6d255&signature=985f1b9e74118387c91223008372aa2056b4441d20eb3c681f8e04ac8e60f910
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Premier League" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-premier-league.webp",SuperSport Premier League
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-premier-league/playlist.m3u8?token=10ced4bfd9177a78a2661c28b974116ef7070b7b98f47ef1b60680fe6f8965ea.1775368747.9b1e122c128c2134cd054499bd2098d6.e365d57acfc71f7b81ad4ad8fe27af3a.cd98385d19985e88b27f553d4d19413b&signature=9159b57e91b37a189db28f3f78d2165811b02673ad9b3e532f0d443f3d8849a2
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport PSL" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-pls.webp",SuperSport PSL
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-psl/playlist.m3u8?token=acf1baff1efa4f5df4ae62768cba3c8ce8f7b52469d749c1ef77b074e29e7504.1775368747.a642369b2b16217cd157ee92e48c0cd5.dac197b0756ee4e6723c6d375b0d9205.08c7f35d45e6fe073c3268a55da01f7a&signature=b58af8e619f3602ce1f7b43a9219ecf188a630afd4d457eccc565e4877d83cd2
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Rugby" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-rugby.webp",SuperSport Rugby
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-rugby/playlist.m3u8?token=b821f07bce2ea864b78378ed9a09c97dc8206b7dea82079716c96bcf5e0c1b65.1775368748.30c2e80e67f065c91c8645f6bb4d2779.3c87b9a60b79a0076f18decbecdaccde.d139e9cc1c013c6d41ec4c4943760d17&signature=bdf58b148a17cb5104ef84466086b0a354cd59430fc442d9e3e5e59b37f8f241
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Tennis" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-tennis.webp",SuperSport Tennis
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-tennis/playlist.m3u8?token=d78a31ea4444c52c750ae7df1f2241bb30a82d48f8467c2d51b20b9bb4a7c08a.1775368748.51ba035270cf90201e339e7c164e27b5.cb2c86e1c9e2f1c4ba103d5e60262af1.387513625c65057f8c24ec0cd04e0625&signature=5ad773366ddc5a2dc67a276c3d47d77a9d3e0d45e130af71e8df8aa249b13044
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Variety 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-variety-1.webp",SuperSport Variety 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-variety-1/playlist.m3u8?token=d19e7ebbe6d3da496ef0fb1726bff828ccc55e7024e7c8e6bba033abaeda7cbb.1775368748.6286d93d577c10a2b3de6e26a1dfc38f.cdd3054958ee55d2a754df44d7caa320.77c80eb863878800ebf095ecd79a9185&signature=0471779b2c8ce74ba60cce4a61a4caa9a829308f6cd8dbce031d05ddcf9101e1
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Variety 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-variety-2.webp",SuperSport Variety 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-variety-2/playlist.m3u8?token=797c10a30ae4379ba2f017cbb885d6b65c6d7e59cf84d9dc16ff2d944f14befb.1775368749.66eb8e31bfa8facb981d889c20423428.0892b6395aeaa73d23d7872b400adbc7.89afd6d62163c66691e087a281ec74ad&signature=c1b5dbb0d6d91dac9a7526ff4db2e0fb10e144a144dda15880ee62b0364b1461
+#EXTINF:-1 tvg-id="za" tvg-name="SuperSport Variety 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/south-africa/supersport-variety-3.webp",SuperSport Variety 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/za-supersport-variety-3/playlist.m3u8?token=eaf9f1eaa7bfdda6f27e46243a51d5ed90d8b12dad54132d329e642f410f4b24.1775368749.6052697eff8068f0958f55365828494e.25d6df676f9e31fc22714b24a794b5ce.f49a52d8c6bb4d18447a12072e6d4155&signature=9fdef907dd877bb371d479e91daf585f2de941c4336dcfd4fae7a6dcaed2cc1d
+#EXTINF:-1 tvg-id="ca" tvg-name="Sportsnet 360" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/canada/sportsnet-360.png",Sportsnet 360
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ca-sportsnet-360/playlist.m3u8?token=4251383f8d488a010140202a9284eec173af34e71cba6827c302f3d350ae69d0.1775368750.6b2bdb4adfe95fa0a51fb9f7b06c826c.a0ccde024104788662ea40bf6bde9fb8.f134bb016afafc33b29c923c0f12303d&signature=fcef476c092f42af7fa72e9cfd3d10f629bcb3a657bef4d93162c7bbdd00f9ea
+#EXTINF:-1 tvg-id="ca" tvg-name="Sportsnet East" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/canada/sportsnet-east.png",Sportsnet East
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ca-sportsnet-east/playlist.m3u8?token=6661f6899cad3a93ae5d27bedd6f5e8272b2a496cdb3080522d4d32d729e0256.1775368750.34fe70485b69a87561da84ed1f6438d1.c6d1bf4713e98497ce5c6c50a2b0ea60.c3840a67056f602fdad1b4331944187e&signature=1ab5b63cadb2700595044eaf772f9acba39a6e42f9eb5e51ba781f713459d050
+#EXTINF:-1 tvg-id="ca" tvg-name="Sportsnet Ontario" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/canada/sportsnet-ontario.png",Sportsnet Ontario
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ca-sportsnet-ontario/playlist.m3u8?token=dd85784aeed9dc24a7e82752e77569e94d0fd45306a3f3fd903e93da82563bff.1775368751.a487705605aefbfd9054786ed1c69377.5c5032ef4822561a65892dd0144f8eb3.eec32bedfea64f8c1703a5bf4a3c42a6&signature=1f301b73de40273ccc0d741efa2f994085af7bc85ecb52b506d7036be952ff00
+#EXTINF:-1 tvg-id="ca" tvg-name="Sportsnet West" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/canada/sportsnet-west.png",Sportsnet West
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ca-sportsnet-west/playlist.m3u8?token=f1106c16c9e253a34f91ffe6a8834be80699a14031e8d97e7f616cf5447ec1d5.1775368751.98f331eb866fd0afa85d897550bafb99.0fb2fdd4e61fe2dc3e19df144cf4900b.e02980d28cb4143c04f88aac792d196b&signature=78b02023009330ac66089b730eb519f1120654f16242ec944f6a3ad03390b733
+#EXTINF:-1 tvg-id="ca" tvg-name="Sportsnet World" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/canada/sportsnet-world.png",Sportsnet World
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ca-sportsnet-world/playlist.m3u8?token=270432bf8a1e8fc152bbaf767867926574d900484cc29243316e116f38b9bcc5.1775368751.9feaf67d93b8c9d246f9ac4079fe2616.2fb49f5e30f4305b1e0a9a1ac9fd5f48.0e2bd7d671393483170eacc611dfc49d&signature=9cb088605e3ae2e2f80e325acb7fb140fc8b697e98c273384c39a4428b8a70ff
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-1.svg",beIN SPORTS 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-1/playlist.m3u8?token=db12b47b04729c4e13b750a00dc6f3b3693b699cc010420495278b9ab35fd97b.1775368752.ab464958d0905ff7631c431141139f2e.1e6a8ded1f661fdd8350b60e59d00ef8.5dc9d9ac0dd06ec2b119e268bf6c8278&signature=1eb4c5dc8acef4f7d7edd76301b7651ad49555f90dc1b2b8e3ef4d56697969e5
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-2.svg",beIN SPORTS 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-2/playlist.m3u8?token=9ee78d77d60dd8294532953b6e62df76ab6fc720473be490bff13f351c12478d.1775368752.c822aae1eacf71210bc8d36f316bd11a.1adcbfba9ae361d535540d08fb97db29.de9878a4b2db70e4cce335a000276550&signature=d43803e6956d1aa895d65b77cf188da001d611637a3a86d832e4361042b9ebb6
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-3.svg",beIN SPORTS 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-3/playlist.m3u8?token=690874cf9bc0b1279e5fc68abdb13e1fe01e38ce9662e39cf81c32b8e28080c6.1775368753.2f150b0cbf601d8c33a0b26ef128f1a4.2b8e0849adfef376567fceea25476f3a.8d4a821501bb7185c866fc243d943284&signature=fc5c76dd67a67aff03cbccef9770fb45324d3b537de79298f0f200f4d5990d7f
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-4.svg",beIN SPORTS MAX 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-4/playlist.m3u8?token=ae96319e2ab7e63c4fc9ba4a8e6b6b141f25728cdfe31f24cf469cff287d97b7.1775368753.98940906640726ee8c83d795e015a614.e96540c33c708b661f845ba7b5091c12.c1e48468cb2a4bcbb5d449ef4b4d3242&signature=2b31a86fe3d4ffda126379ec9f767ba5f77df15f53075a09de114b60df7fea8b
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-5.svg",beIN SPORTS MAX 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-5/playlist.m3u8?token=536ccd8853528e3e447ba61ee21d115b023efdf633ae7daa39013f8a3d71d9fe.1775368754.f33cba66675410aa19c4279143bef033.4b4d4f27d9273a9dde69c1f0725ad67d.969840d2ab93ed447d6676d5f514b8a2&signature=cef7f5285b1a15486b01801f7bb7ed0d2665c224242a94d074e90fa521428a49
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-6.svg",beIN SPORTS MAX 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-6/playlist.m3u8?token=2264a936cd9251d7732589ba8ed11a958d417062050fd067c99cc728276f29d1.1775368754.e1fe4623bf6556427251506affb33efb.f115600032151ed0b09f3dca8ee96a3a.a91b30459d682f01c15ddf35332df722&signature=df45abbdc6dcb9248d13ae7dbcd67fc4f34907fdbeea4e0e1002f0a8c23c6b3a
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-7.svg",beIN SPORTS MAX 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-7/playlist.m3u8?token=d7730f56f104385aa65ed7b57e767a67c27d0021877f10b88641b056bc642bf5.1775368755.d1188d615fa342a96d61aef3c2d6e7ad.e0a8472dfa1040f196df3ca584bb0e24.99095fd5408b36c82fdb72a09a1b882e&signature=0964a0b1d30a29479451d5eb1d16f4c7de2a0be2feb1e7c845ee1012f875efd6
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-8.svg",beIN SPORTS MAX 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-8/playlist.m3u8?token=10200dc92480ccb32b8ebe751f9590884fcbd9855b2d28becec6cfecff8350e2.1775368755.e9c9fb7c0f2af4af700d6d628aff4c62.38e26d1cc0a98832ea847dabacafc502.481f2d21f2c8c7e882c86e0750918c97&signature=6e54ab2159d2e1d93dae8008ddc54f1859f92180c354f86d21f67c261437cbed
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-9.webp",beIN SPORTS MAX 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-9/playlist.m3u8?token=9affb108f9f6dbe887ed0b72cfb1f8f21e387332f0aaef9d1c86095b8060b691.1775368756.ed44fae925b5bcc1d85124b945b60497.a9c604adc7dd149a89d01b94d3c86622.b84ba5d947d6ca2c50d7b767fa6f2baf&signature=7f6bf897616a9d10c2a19bd545c9cd92ccebd0b04979251c8412bccb633a97ee
+#EXTINF:-1 tvg-id="fr" tvg-name="beIN SPORTS MAX 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/bein-sports-max-10.svg",beIN SPORTS MAX 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-bein-sports-max-10/playlist.m3u8?token=355100d119cac36df9c57e13be57a2d99abc15c69c5d19373cb1c39b2398b191.1775368756.01501088c2d156ce8c07ce708959fa85.5f1e18b7e46ec3a0fa56400a29caee50.6b3a7dae1e82a0f8238ca72366df1d42&signature=609fe028d61d4828e0e37a3858f075452bb722f28f3d71eef5855f88de2d2570
+#EXTINF:-1 tvg-id="fr" tvg-name="Canal Premier League" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/canal-foot.svg",Canal Premier League
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-canal-premier-league/playlist.m3u8?token=4c5e38cf97feafcfbedeb060d1661314fc4eb14bd6b690a8254190c081100227.1775368757.3fd8ea011e8bad5dbb1288156dccc9c1.4a5d6ceb2fdf842d3a5d8e8ecd653ebb.d559ec02fe7145529e1d97de294067ca&signature=c7a7256b071a4db87dbe85237d638795a032034ce83f2600ad1b86771fe765d2
+#EXTINF:-1 tvg-id="fr" tvg-name="Canal Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/canal-sport.svg",Canal Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-canal-sport/playlist.m3u8?token=66a9a97541aa20cd5f0523c55a5edb9d64e37cfcf7c94450601b1afbbb5aa524.1775368757.c5bfad3ac5b0085c21380e625fdb2769.ac9d8209b7526edeef30f7b2fa382c5b.a0ec2dea66f9dc5aaebefdb35d56c578&signature=2260516fd28f8031e56e1fbc7de8c770037f8b6c320cca4dc09c859d360490be
+#EXTINF:-1 tvg-id="fr" tvg-name="Canal Sport360" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/canal-sport-360.svg",Canal Sport360
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-canal-sport360/playlist.m3u8?token=f701d1e035d0a586c30a3a729bdd6c219d1bf507804cef70c9adc0ac8ff2c405.1775368757.c71e828396ecd7ffc90171789eb93c3c.50f1d9992053382d066b808c3d6b2a50.31e8d7172c41ae8a71ce83c4ad7884e4&signature=1fb6231ca55d46fda88d9ad5f49d9aa44ce2ee48d7f9f5169bbc2ae122a6ac4d
+#EXTINF:-1 tvg-id="fr" tvg-name="RMC Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/rmc-sport-1.svg",RMC Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-rmc-sport-1/playlist.m3u8?token=273a4a4627426029f1d25f459f37b9dc8d93dd8177d5f49f5e9c0fd79895b97f.1775368758.baa7bff9b668e0a289be584c12a0ac88.284c2177258653b702e07975b074fbc8.e2dabcee478efce83d9e9456c8f53a74&signature=618de4be6ccd775e982add808331d98fe9e984c13a5a647c1fd787245ed07fde
+#EXTINF:-1 tvg-id="fr" tvg-name="RMC Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/france/rmc-sport-2.svg",RMC Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/fr-rmc-sport-2/playlist.m3u8?token=25b4d259e53915008a98d11b95da5a42739b7a3ca4352149fb7457fe7059d789.1775368758.032a28b3ae9b93a88f711855b656a352.87c6faaf2b6bd13d70fc17d538bbb5d2.b244229efb7ed8ee3832896512de3c07&signature=f47e4688397c8fd7b98d41a41990c12209f76466bcf48e339e49de8b314de6c7
+#EXTINF:-1 tvg-id="es" tvg-name="beIN SPORTS N" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/bein-sports-n.svg",beIN SPORTS N
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-bein-sports-n/playlist.m3u8?token=d80a76595c16fe7d61c2befc821908a0482b46f1a88ee801a593536f9aae6b0b.1775368759.ee0e72e09f7be897f74c911758d0b65b.e57b206450d29cc1b2597860eefef345.bf8a54e1e6db351a1ae9674101f4c358&signature=809e7516dade3665f161deef2ca8048107d69cf43049b35bfe51c1e4efc188c0
+#EXTINF:-1 tvg-id="es" tvg-name="beIN SPORTS XTRA" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/bein-sports-xtra.webp",beIN SPORTS XTRA
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-bein-sports-xtra/playlist.m3u8?token=ca01955185aaa1750ba46836a15ac499953dfb25dd91c11c5760cdd9a02724b1.1775368759.91d1e526d3759e17d2b5f7386004a6c3.81bcc0ff8b0dcf9edd26c4172be6e477.e86bc37057873df4aa58355512baf0ac&signature=9fb9448d953db14c58c50bd2c78629df1f6b8720ef235138cf97c11de890af01
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-1.png",DAZN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-1/playlist.m3u8?token=3484986c1ee8713245439b7b78460eebbf9c277cdd8b4881928ff61cfc1a934e.1775368760.d48c64c876ba9215bb917782c724af28.e44c84fa999c9d4ddbecb4e6eee03d29.ea28ec96c43570bc5a6ecca281228206&signature=39f8684ee356e90f3541eca1748401e680253e57b79c0b5d99366099c89eed8c
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-2.png",DAZN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-2/playlist.m3u8?token=c43e459ed2e7483d1e86085f5095510437ca9748cb70b4a4ee4aa6c998f9d90b.1775368760.0333777d754d852f622abec1fe6d5051.0274c12c43f06740fd3c115259a3021d.5d8d45b095b3a1e8dbe94fd4f9e8e403&signature=85bdca7c3557755d64d3547300d055ebd0352cf555bee24c7344c0b518dbb713
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-3.png",DAZN 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-3/playlist.m3u8?token=8477f48a1b4c31bc53184157be8133811f357597a940a93352070d3562753a3b.1775368761.defea60885eb5664843fe5e203050f11.7356a92fb4e4505f38d0de41fc4fa515.844fe3aa97a940fd0fec04ed78f147cc&signature=105dc47079fde9d37cd51fa897c19229c220e5c5f812df5de58def7d9793623d
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-4.png",DAZN 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-4/playlist.m3u8?token=a33d035089341c8ef930d1a5450d3b1179c864643417520219460e3d343f8103.1775368761.4f75975f7a3ac005a31e2fb75cf642ef.10e0106e156f786f442eccc2f527dac3.66d19e8eb7acc30defce4b6b0754fdf9&signature=7e6494fade81efbad3d2014b7adda7903ef355bd5d6cc063c6c693db1dee5d30
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN F1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-f1.png",DAZN F1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-f1/playlist.m3u8?token=49a5cafd91e7a0315b387355952e4ec95bfa79511d167cc84fec747df9b2aec9.1775368762.e9da89378da614b8652c67a3d2f7da24.8a6a75e6574bdc94bf4686d45605e853.60e96957b8b60cd56d6368757c699000&signature=3a4abc9757f1447efb6ad4d2a762644b9abd180aff3c16ed6783f49c83d1ddbc
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN LaLiga" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-laliga.png",DAZN LaLiga
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-laliga/playlist.m3u8?token=7995c59a608310f4518c766e6bad6680656e176dbf9799f338b7b5671df1cbb2.1775368762.e847c9f1368d14a69d0744ab92276d4b.d77da407aee9288aa951297df2c33e1c.d05191f71632c399fcfbc3291ec17c08&signature=640ed472969a41787e9818b4a34198c0a1a91a92d9cd7b16eadbd6dbb928e77b
+#EXTINF:-1 tvg-id="es" tvg-name="DAZN LaLiga 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/dazn-laliga-2.png",DAZN LaLiga 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-dazn-laliga-2/playlist.m3u8?token=661f4dd128ee7bf9bba2ba48b2b1dca99be98d015da0daf80d86753568867c0c.1775368762.de36abf674be177658bbe85f6e1f75f8.4bea4a6270f69b5e98f16a83b763c779.bdb941fc6f9b9f82b72b58e382ea5ca1&signature=f2bfbd895f34d8c4c54ee91154280834453502f42fb77478acbf31a5e209220b
+#EXTINF:-1 tvg-id="es" tvg-name="Euro Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/euro-sport-1.png",Euro Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-euro-sport-1/playlist.m3u8?token=c5477b2369e0edaf71b38746edb7d8c44232e57d5e21046bac4c802bc51fd2f1.1775368763.f36ee89c7f4d0b14581bc51dbcf7e8bf.3a2cf9bfc03a03b1623d7050ded48599.2c17cab3df7e4be304a4304a2df7c720&signature=a02845e47613d791a6fd4acd723da48e04ab2edef67b4a8af968dd5742d4ba90
+#EXTINF:-1 tvg-id="es" tvg-name="Euro Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/euro-sport-2.png",Euro Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-euro-sport-2/playlist.m3u8?token=e2195cc5c2ef1f2801e9af3994d1768f752dcf17d613d484d701386c7ea3ffe2.1775368763.76c72a2f56205a699c03f741946d5557.78fbb5aaafa9d5e4cd743a59d3eb8fb0.1014e8a3140a1933cff90665df3db90b&signature=d1fc5426de724d9840c65d09e8f1994d59a4daa59391735dc0710203dcd0454a
+#EXTINF:-1 tvg-id="es" tvg-name="LaLiga TV Hypermotion 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/laliga-tv-hypermotion.svg",LaLiga TV Hypermotion 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-laliga-tv-hypermotion-1/playlist.m3u8?token=ff432d03214f0a437a2d3a4e6a42d70b29cb02364c2f2d44ade689b3fa16931b.1775368764.14e56d566882f5ca5828b9a18e0c3764.b4ae7ebfdf35bac0b34756ba05b41a2a.c65965e7d5c177b582ec087bc201127a&signature=731e77b481dfc0b21fddc369139f2e97789ad02aab4a0a2dc5f717dff667ff8c
+#EXTINF:-1 tvg-id="es" tvg-name="LaLiga TV Hypermotion 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/laliga-tv-hypermotion-2.svg",LaLiga TV Hypermotion 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-laliga-tv-hypermotion-2/playlist.m3u8?token=bbadbf26e70545992d60d4d3a41270b6562579eec2240ee439813cd2d65bb915.1775368764.7717dfc66bd08c0c41a2e45e86c72851.a5c70ae381e19e64ce71ba1a083264ec.44a82d2bb32f3c63a89a36673755f16c&signature=6a8bee32948ecc7914c118dc0402a60a038510c4a08fff8acda099c1072bad9f
+#EXTINF:-1 tvg-id="es" tvg-name="LaLiga TV Hypermotion 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/laliga-tv-hypermotion-3.svg",LaLiga TV Hypermotion 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-laliga-tv-hypermotion-3/playlist.m3u8?token=63812bc390c8fe3dd4a26b717d3a1c3584d0fdc6773f8dc2d958331f2ba578e5.1775368765.61474e54b64ac6f4647ae1e5c2ee01af.109832677261b0e26ae513b2c27512e7.b8c202a1187fd7bd5d954e65588216c7&signature=af161a5a2935f648df2f0131ca0e61a899f4b2296fd90bf9754bb6f9e343757d
+#EXTINF:-1 tvg-id="es" tvg-name="LaLiga TV Hypermotion 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/laliga-tv-hypermotion-7.svg",LaLiga TV Hypermotion 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-laliga-tv-hypermotion-7/playlist.m3u8?token=236f150b2c7702d0652de2fcd9362bfd49db8f592e8e2cc9e39d5d0c903ea4aa.1775368765.ada05ef1f9ed8a2057043b81908925c9.30adbd5eadf55e3deb8c9ea81e91b6f5.359255eccebb4419a30a37484c4a6a80&signature=9db8501814c81f239ad7b9408ef210f83f2dc9d65808801b02f3a93dcf9d5a90
+#EXTINF:-1 tvg-id="es" tvg-name="M LALIGA" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/m-laliga-tv-1.svg",M LALIGA
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-laliga/playlist.m3u8?token=66128ca83c0bbc4124616f8fa31062f461fb98f9de9d63a4cc7500f4f6259275.1775368765.666ae2ea290e82d67abd56c9b8de4062.0d15ec517cec680de107fd98ce9d8ce1.cf51056c0919c797b148726dfa26a522&signature=06062f75528c150602294840a9d2b631962f418053dbf36e570b390d0fc8aff4
+#EXTINF:-1 tvg-id="es" tvg-name="M LALIGA 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/m-laliga-tv-2.webp",M LALIGA 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-laliga-2/playlist.m3u8?token=b774254627d62facaa3d2d788bbe6edc63f49eba3f6bf5d4f614b5bbd0eb1c88.1775368766.c4b4698940d081cc86e1ff16a9805dea.e52d777cd8d29d9df01be81c53f4bc22.97fec7910c48a06a5cacddf5b5b53c06&signature=2d225c8eb2c6d00ab168f6f878b2428015dd5a8d1f1fd199da2f4121f658994c
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-1.svg",M Liga de Campeones 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-1/playlist.m3u8?token=de718e1f643a0b0a88868f2fc99a456400413e28116626029e811c9363e6f185.1775368766.f44a5920f08d2343b80bcf0ec9fadfca.ed070f358a3b0725008f4b923fd256ac.6f4dd203fbfca3a897ad7c45c587e74c&signature=0d557d666a2888c23909264de2ab0aca591fb8b038583dbd082cb56c8f233c18
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-2.webp",M Liga de Campeones 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-2/playlist.m3u8?token=dfc1cd5a0f4997b4ec6f84e3cd777e319daa7fa3cb48e24a9ad966d1f2ed7f55.1775368767.4f1fecc10123171ab8cc37485c6fd209.b938c921d8ce9bfb1c0fd459b6ab541e.69625e07a3ed0ef5022b7343a5a2faeb&signature=0e5e410bd04c02f34ec2ccc4c9d148dc2735f23baa87a26c97eda4208a11fe08
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-3.webp",M Liga de Campeones 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-3/playlist.m3u8?token=c6eb2efe0d2e677824d0c5b8377acd189478255f86d5aafbcb6d41467a0583eb.1775368767.3e6d88e7de5a66d99d4d0c20546580fc.9dbef6105d6e8b03d4c74b96052ab145.add4abfc1b647cb657babbb83daacfc9&signature=8ec5ae9097bff0c8735fd9ce6b9cae13dcbfbf05db1321a85604f1464eaec495
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-4.webp",M Liga de Campeones 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-4/playlist.m3u8?token=2832ebc79757b4d080ba8e6da97a0ce21c83c9e1b6f211850929018a12a22554.1775368768.7ac02152af97050f5f2997bafef3efb5.c3f5020bb1830a5db5367ebc0b8535be.318c77b7c354998b635881cf8de711af&signature=af097c12a20db87c320a0640a20f5a7b3e2f5811dabde78128f1d67ed9416117
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-5.webp",M Liga de Campeones 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-5/playlist.m3u8?token=48b7cdf8d90bfc99b9b5e8450208fb094aece8001674261646545d0a08a2a981.1775368768.6bf59100c55cd69b3fb1fe07d94fb6fc.032006afa4856df2ccdb5a0caf46c982.d1a4f5a8ab044df4dc123997e16ad1b4&signature=cd269f3f77a9e9af9e86878885ff4b93858032a7c16b1561324a12a1d32d9a66
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-6.webp",M Liga de Campeones 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-6/playlist.m3u8?token=0670e54bb4e76ec9564d00dece31ca7c52fc437c107346d0b177fd873586307b.1775368769.64da088fc1b6104328691bae4fa06438.4b0c8d9d1f340d09fe44919ef089ee57.bb283032237225f51b94a5350df82a8c&signature=065c15538cd6f58f6b0d113536dd496dbc97add54365429671469a77705c3889
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-7.webp",M Liga de Campeones 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-7/playlist.m3u8?token=e4118e55da138c38ecd3d37ddb6f1c06ecfa1eae261091ed14bb871ea4be00d9.1775368769.f8972dc9be9255297c675c48cd5c3a56.f63ecd627744c6e8111be645aebc291c.31d1d93f9833b34e9a28f85ee553683f&signature=f8887bc8a82722e8724bc828a7142c2c2b87b88c662c646df0c43bbe05056ba7
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-8.webp",M Liga de Campeones 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-8/playlist.m3u8?token=3b07949502e475a851406e35eb9afa04ea84669b9b26c8ce0b181d2b6afc0abb.1775368769.acae8dc2da77c6aaa125545eebb65970.c3b35ef9fa1c308c7aa76a37325a24cf.a5dc72326ee772ede103731bd4a7faf3&signature=919e0ee0c28b89e118bbaeb97f1f40c9da6a072f242d9dac9f93bb25703b737e
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-10.webp",M Liga de Campeones 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-10/playlist.m3u8?token=0d63dc1dca42a35e1298b3f7739e46fe69580400a45524f968b8a8e8557070f3.1775368770.041862dea286249c7506d7b961e5ef9c.735764b1f19ebfe75857df1cf41b858b.bf2da493e7c2d252d4ed2ac321a26870&signature=e44cfc80c05d01001a949dba9f684d29dfe789d405e0340d6b094af0ead3705f
+#EXTINF:-1 tvg-id="es" tvg-name="M Liga de Campeones 15" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/spain/movistar-liga-campeones-15.webp",M Liga de Campeones 15
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/es-m-liga-de-campeones-15/playlist.m3u8?token=ae7c5048dadd31e53948f2e081f49759f1fa26370b063e757afdf92b53b6cc88.1775368770.037dd28ecf9fdf60fd5d5d0417e6b7be.6c4a4e92f12f109fbd5908ea6c672a33.48e2c8372e57408eb098720391860560&signature=dafd676dd618418d1686bbb694b2deca610e466e1174e7f6e7ac14ac6a925095
+#EXTINF:-1 tvg-id="it" tvg-name="DAZN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/dazn-1.png",DAZN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-dazn-1/playlist.m3u8?token=7478d59e4d8fd028aa05da87982ee1f2ac06799dd7fb27b9d5e191bab67965a7.1775368771.5c0ca6c004831db8fa3917dcc032e0a1.19ebc392ffc8665281f3999a75025092.5adb1b7d85f53838bd0b3dbf4415bc71&signature=af4c1a563c1cd8898dcaa230b1c9e771ddbb3288378507d2a8d2e997979788d5
+#EXTINF:-1 tvg-id="it" tvg-name="Euro Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/euro-sport-1.png",Euro Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-euro-sport-1/playlist.m3u8?token=0c0c784a9c94fb44fb27c87efc5397d5d1ec1a7fa2da7bb221d518ca96eae893.1775368771.e271672076871db3dbe73eb25beffe8a.06989fedfbfb993f326000da6c66f6fa.b3f6d8df138299f3d7600889277b618e&signature=ca00d1ae3508737094533ebd9cf009e3cefb49a42796b2a186ba9324540aa379
+#EXTINF:-1 tvg-id="it" tvg-name="Euro Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/euro-sport-2.png",Euro Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-euro-sport-2/playlist.m3u8?token=dd463c8ae4767f87398c43422252385c63083d3cfd13ed354f53b389d2d66589.1775368772.be9bcf0091a96d88b70126c3119bf82f.ddad512de583f16d6650a0f45b4c249c.9754f390fd12090cac456021b1fb102f&signature=127ef3f3427d279437763d225d4ca17fe001fce2a98b322cafc3aeda0160953a
+#EXTINF:-1 tvg-id="it" tvg-name="Rai Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/rai-sport.webp",Rai Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-rai-sport/playlist.m3u8?token=458a55d8d80fa60be126bb99f41c66e3006214ee90b8b61bf2c209be3b2873b9.1775368772.820a68163884f80b7fa5a8f0688453a2.26efefc8fac2551c1a2fd23769576e91.563bb42f4cce89fd8502cb1bf998b2d9&signature=e59d33564a5ff68d204eda4d6875b65f0d225b34813bf3bc1c927d87c3c11752
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 251" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 251
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-251/playlist.m3u8?token=d903d57f5d73fb7dfaccf418bf70bff8d857af59fd67ee5e90dd6dac7c63ad05.1775368773.550b5fe4b81c874b246fe34fabfec5bf.119b37b4513e3bafbafde7db4fa39dec.f98b1865bebe026d39b7e0602eaa9a11&signature=a34c90a6f82a7fe8d162a97983bb7b721f913b1522dda577766f3fa1dfdf5e91
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 252" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 252
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-252/playlist.m3u8?token=cca8a123decbe245a50e5bba8d8fb19a601fe007c7429e6670ccbadf494e5040.1775368773.5e638644b47c1b469f908922fac8aca3.9f1b16cac3cfc6d6b5801469bbc9e3ea.d2e1dfeec75388057e1485eb65099796&signature=435ab7fa6d4462a336bba9192b02bcda9f61942dd192b98552ee74cc01f2ee5b
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 253" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 253
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-253/playlist.m3u8?token=cbb46a891b8049ee1eccf4a2e70c53de5455219777f63da1ae0715006cae5d4e.1775368774.3d61f05e04cd6f39a75c667bcd12f290.55451eb882897883cfa9b30448212372.54486580b7a4c4f74cc4a48b98e9666b&signature=02b75ca672e9b075cbfa1305e65bcac6d5b36cbe077ff10e0206e548150dd4bb
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 254" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 254
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-254/playlist.m3u8?token=ccfbccfd2ab4decaa9ee8d746f82113405307bc683895c43277823a111ced88c.1775368774.4a7c8d597bce3e3412130a4f0c79249a.232f0d7bfe6523a385dde3dee4e16c82.a7d26a0f9f5a80905fa4f2cfe465b25e&signature=5dea3d4f33841a85df41c2eccaed1b284a67d93c61c0934f552772f1d8dd5abf
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 255" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 255
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-255/playlist.m3u8?token=4423f46fb663d23b3cb8c6b4234e6d6443a61dd99ef855a21e8214b04d3b86c2.1775368774.a28ff1495a41476e4ead36179a74fef7.192540c1f444ccdc9ec5557490e279ff.5098f809d8bb05fb921962fef8f83c00&signature=a7aaa3d0f8de729c715e3ae12c700b6f2a11f627b128a41f69eafb65f17ad7a0
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 256" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 256
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-256/playlist.m3u8?token=0639fcd664e031d4776591310b8b2e6f6f5d78a264bee227fd6b2c9e82b65311.1775368775.adeb9daa3702192a356ace8da9c17896.e833de9e8b179fdbd2775726b851956c.2be350bdd8291424d5f97762c8fc2846&signature=dfe18b0771d11299a9e4cbb8bce3f14ad28d62a9e83f4951e4488f6494786b37
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport 257" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport.svg",Sky Sport 257
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-257/playlist.m3u8?token=6670d16c5d2bcb10e0e006b37ee85420f2c58c668ca0f915a723dd4a3fe3a6c3.1775368775.b364a75161476de1038c8eeb8b727093.bcc566899cae81d119592f157a33ba2c.6ba6901fc796b0d2e329bb5ba904a388&signature=94e50d388a5e7ad475e15dbd93505db53377364d698f99260f240de707dad694
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport Arena" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-arena.svg",Sky Sport Arena
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-arena/playlist.m3u8?token=1165129a751fa9586ceaa6ddca89d91143bec2dcb26e37a0fbe622824f92b999.1775368776.f39dc7b87b48db492284961e3d660d6a.21444e0be3066270d54ac09df8edf849.e08165740678007b61e2de453e91489d&signature=5cb96b331c03b7f1627398c471861c6424a21d868a11a6bd5978c31ddfb39431
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport Calcio" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-calcio.svg",Sky Sport Calcio
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-calcio/playlist.m3u8?token=741b605f8786db1f64e01d7206cdaf5640b332be5949548bed26dcae3707c992.1775368776.75015a5e7903bb57e7b1b8e276d249a1.11e4b7c2e8f66e7f3ee652c40617132b.31eac5b4d16e6c6457a28ebbc60cd2b4&signature=91d47d032acacac11e7ebed60e6d23838620016f4398e1da95c98a3dd979110f
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport F1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-f1.svg",Sky Sport F1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-f1/playlist.m3u8?token=1528c2bb4b62572f5e4469a62e28ae5d52540ae8abcca61b13aefd0cb34b35e9.1775368777.bf14ac38af29f11e1115c840a58ed1b1.0cb84239ec069d491208ac453ab8a6aa.1bfc3381f2a81e714e3c2f0d02a3709c&signature=94b9c795a15547152fa148ec197876ad79f8332c36952037402951041312a7b3
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport Moto GP" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-motogp.svg",Sky Sport Moto GP
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-moto-gp/playlist.m3u8?token=3b9b272fb57c4f375c4877e66acdd7d93408b05bd98d4c6d1cf83f524705731e.1775368777.e05fe88c4d74a34e826ae49f69aa426e.e01ca76eece0b590ace284025af8b604.8241b111be8f6586db03cb3954304562&signature=26666fb1df0c4b96446fec957c1aa2c67e36634c6a3abfbe9ce0718b415e3fe9
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport NBA" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-nba.svg",Sky Sport NBA
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-nba/playlist.m3u8?token=72726622ae819331b036e8a5e518ffe03e965677904edca162c498c83d24cc78.1775368778.abbe0b29002aa59352acdef7351c9ed8.5b8a08577a4098a8db7d0156b8b73513.a965436a38a680bb50cfb90004af9c38&signature=55481dc5b01c16babeb582366adb40bb3b42846112551f069509e7eadd8381cc
+#EXTINF:-1 tvg-id="it" tvg-name="Sky Sport Uno" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/italy/sky-sport-uno.svg",Sky Sport Uno
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/it-sky-sport-uno/playlist.m3u8?token=67e895652f3a950129fc88f60e5d2d6cb8ef189e4be895ccd82e50254646750e.1775368778.76999f7c902094dcca047cd959b994d4.c4f3f1ef45dd085a45bee6f6f8919eb2.2afb7157146d54c15e1294d0a632493a&signature=874ad9dc3fa2bc5601a49d89469437a3975704e598786319585246911c63af8c
+#EXTINF:-1 tvg-id="de" tvg-name="DAZN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/dazn-1.png",DAZN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-dazn-1/playlist.m3u8?token=c08ab818d43e8f9c4135cf10182f72da089ff0e392523127395bc05650eec776.1775368778.d7ccb5a28dbc06037e6104c3f0751c8e.3158b6e22ada8142bfe026ff0b566f6f.95a6bf33f0fdbf800784a37cf7454ce9&signature=5233007d2abb7e848b592fc6b9d996b68d55c0203e3dc48954dee29b6816ba81
+#EXTINF:-1 tvg-id="de" tvg-name="DAZN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/dazn-2.png",DAZN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-dazn-2/playlist.m3u8?token=cdc910dff2f4cb0dc01820911d0fee296b67bab7f675f632ac5f991328f6da27.1775368779.af500e540660ee792e3839178b69359a.7ad19dc53ed43fe3c838abf1955e38cb.5c50248927556375b5dd0814e87d3aa8&signature=4ce2fd87541ad8f776d112f0a5092a31f480923901fc98ab166a2550ef71d2a1
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-1.svg",Sky Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-1/playlist.m3u8?token=f7d4b40c4e172ba73bed8f09c57eadf6af20a6ad40d5db4192f1af5bf0be1db2.1775368779.d5f9a87e75c2683eb9dfa45fa12df0e1.93e79650f89a80d14ac3bbc3b1f40d89.87fa5b98347eec3c6829deac9e63744f&signature=5eac16d350e0aca439760d886cde55fe90cc1e5068761c663a1fb3f856f6b20e
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-2.svg",Sky Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-2/playlist.m3u8?token=377da045a7e1e0ddb53f5d1f99c18dffc1f2e69f1f448d979acf1696f5d938ea.1775368780.6698b37dd2176fc7fafc0748116e65b5.7437211ffc8cadf5219dc45f627cd2a3.339bd487f1a76d245e7e213ffa90f4d6&signature=cf6c93217d17d3e83c12021351bce67458c7bdddc4473e9f575bb9dd9ccfce10
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-3.svg",Sky Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-3/playlist.m3u8?token=7a497d8b9d9bf91054b158c31ce697ca1178aa4cbead828ca8e2c67fc4d8cf06.1775368780.1614a6bac3f36efdc3a891c4182ac48c.4551cd1afc624e546af4b147441060a7.3e0cda88e4cf2af0ff51bb63e1903892&signature=dc2325f965627acfb99367c520a57ede0ab8d2e1a78f1c132102e76507ea11c6
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-4.svg",Sky Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-4/playlist.m3u8?token=ad47ffdf707a32291c0c2f8af27b5cee797a1cab34d91c48b5f2cd165e5c2e99.1775368781.c89ebac2cab1e35edf43cdbe028fa411.c6f6129948d45981f954f9c82fb65811.e97995c70aae28aed42f8ed87c1ae220&signature=8547c7914f046c65fde3ce6a9706e78d3bc035c88e36a9313d703443a7e9825e
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-5.svg",Sky Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-5/playlist.m3u8?token=82e642748d139177c77ce111325e92fc039adae9b34c5753099dfe41532ee427.1775368781.283224109d073a6cc32f3b1da060b999.267f9f5cf44519e24b299e16b63f4bf2.8305c8b3c9b133791aa4c71326a05022&signature=9eced7b8718d9517712d9a556ed3ec05c321c9966771c59aedd7762fc87f1e58
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-6.svg",Sky Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-6/playlist.m3u8?token=da3fcdd0a8cf441b6cf1a6acb58eb50d0ba3d034ab2ac25bc159c600a89e85b1.1775368782.7d6c88c4a282f9d3a0d76e400c7ae65b.38260a54d2bc2308f8acf049fe1238f8.c0b9b9073326c13d862bc9bc286f8bc0&signature=5d78c7611ee13ff24f74339e0c89fbd24031d2e5b9c09142ae01cbdb4d72e64c
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-7.svg",Sky Sport 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-7/playlist.m3u8?token=dced367fea4f0b5bf534cc3bf3acf63286b6a38f2fa7dbe6e1ca7a676b0f390b.1775368782.3e3a9242383db6d49976b89fc78c1584.b7216ac328516a3dc1543c39d3a00d27.7f0c1faaa8a97b88ff0e98dc104db946&signature=cc920447a4212fe5e6687c2d9007f2b85be4ec5ddc213f36ae8e8a14c3669da1
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-8.svg",Sky Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-8/playlist.m3u8?token=80d2ea0e8e365c3b9c0f6b3afff667d2f78942458a405199fd205bebcbe9b15d.1775368783.2362ab7ae5fec640c9c88a362ad8a002.4c12de06f8f2958f34b65666664969e7.4e63fdc6820f3d4d8e6af7de787c5e70&signature=43f5f47851a22768001513b194a34ee54ccfedb4131c45686ccde0bccf71068b
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-9.svg",Sky Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-9/playlist.m3u8?token=fec69d4ed3cad2d2c03c81f838cf73bd33a21bd4c8b79830b40b2a523aeb559e.1775368783.7d0d6bcbf41befd17ed64d0260239b85.48f77fc2921f619d0c1791e6c34c43d3.6ff3a12c79d242b07cc1ec307821aec7&signature=416656bce780ee10dea0ed451ac30bf85963aea086f55bade5eb85f2435c7140
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-10.svg",Sky Sport 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-10/playlist.m3u8?token=0221fa476c068bc98a3af051e209c77a4f8af0a0695a68a34853043148f06e73.1775368783.3b33372588569aa50454f930dd251758.c9fe9ce457861e16aef367c672fe4d2e.ec7831b79235fbcb9ab91f15ea971299&signature=de782db06a0064ab67e047a8e9c7924f317ef1af5cc28d772fd1c1061f6c8570
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-1.png",Sky Sport Bundesliga 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-1/playlist.m3u8?token=76ad931cd7ab3d1ee7b54b206b43f46b78af9155a655a5acf61562d8905797cd.1775368784.c9d7f838cc6f6f02e91517987a37a192.8f0bf0a85e790a9f2dcfc9e61f41c882.a1e12a8cc94b3c74d185541c2563e0dc&signature=896efb3478d9d9f4df81fe6535e015c77d84ee22d03157e75eadc248bf997e1b
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-2.png",Sky Sport Bundesliga 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-2/playlist.m3u8?token=1f8535180f2d2cb8220d3ed14f99a8879065586f4bfec6c8925ad2614ea1ebec.1775368784.4409c3f0cc8648d3f3beed1a93861513.66b808b2b04e0b8ec00c22911c8948fe.6d5aba3fb1a6e55f6d5095201435ac7f&signature=5a3bb03fea4724dda6f163d77b9d4f56bd9f0b6396cacf2c43486f8eb7b08421
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-3.png",Sky Sport Bundesliga 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-3/playlist.m3u8?token=a2e843e3302e124b92028e8ca5c9a55a2ec2adb59f752f05c47d2f1ce611380c.1775368785.b6ee8b43365627a6b920b9c3f16f7774.d928b840bc2027e15abea089953f6894.2b0aab4ddb21b3d21adf38f5d41605ef&signature=547568ffbfb1947983824b3d69bc85501bbf1afa9d45183bfba64efb71158b3c
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-4.png",Sky Sport Bundesliga 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-4/playlist.m3u8?token=76fa9d388f3c41f959aaf30db4845ec8a6feab393f42548eafcccf7efd98026a.1775368785.773380f50a8d51fb6882d0ed75f33a65.f84bb92c0bcfd9c1133a23aac36f245d.1c2cad67ec0daa4ad5cf30d626a6b664&signature=5b1d6287bd6773a412c4f353b75ebe6fc19388bbe88f508ccd02aab0470333f3
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-5.png",Sky Sport Bundesliga 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-5/playlist.m3u8?token=2c34fe91d176ee1411fad4a25c956d33e60338e03cdfc41b8185dab05706fa75.1775368786.57734af9fc7c71ca582303135879d19b.959262555888b75ab747d6f0bc1ebaf9.d0e8d9ddd772eeb7e1b9eac90a1ae620&signature=140b7c4d24f8e5fc75ccf98263093abd92a327bbf5a7f7f4b137082678e1746b
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-6.png",Sky Sport Bundesliga 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-6/playlist.m3u8?token=926fa94a678f6c4bc4e0d117bd6952755e9f066777db52ab4b5e11d6b91d5cc4.1775368786.426f2e5a70b0fbf0ef714b9d74f64ae0.95402747ab0c31369b4be52699580777.c3136a5cc47349beab6cca7302e2dd16&signature=c8bf61e60be7c9a2aca1bfc98d9330afd56aa25e324f80c950193803953beccc
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-7.png",Sky Sport Bundesliga 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-7/playlist.m3u8?token=d58393f1fa109567db956f35b086f81c990d718b7ae3a6deb71e9cd522e373d8.1775368787.7958704ba462ad270482730f8b56305a.05ad9afe4651e6b9cb085dd372b365a7.33b0e19f2eea48da4d9cb93e0db32be2&signature=597d55bd03dd43afd0774e5a3418140d517a341a2c634af50926ed6e1daab987
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-8.png",Sky Sport Bundesliga 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-8/playlist.m3u8?token=f7284c67bc1cb48db04540e1c30d9e3113426a1020005b5ce058a12c233053e6.1775368787.d057bf7ccbb32072b1aa546c7de2056a.c453440134d3e97092d470597a453d4a.df641942fb44a205f0b9cecf4ef79cc7&signature=567c017f0d77991fad03ecd15d9e3281e0cf751b7448bf9192257055cce236ea
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-9.png",Sky Sport Bundesliga 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-9/playlist.m3u8?token=2a5e1b3d79c34d937b52928e885dcfac6f7028dadc02b54990446e50cfd4cd35.1775368787.e5fd9acc7f2fd998bd7bad438a29d781.788c9039485301fba511fdb58ae5cbec.01ef74794ba3ca6dd7867a39a24f47a3&signature=b92183efdbb87afc24830d832282675da308639d859e05173f03dd5e950d3c39
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Bundesliga 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-bundesliga-10.png",Sky Sport Bundesliga 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-bundesliga-10/playlist.m3u8?token=0148aba0fd61ea8901d66b6aee2ba8cc88f1dec02bbcd6fe796f288d8b51e91c.1775368788.f8c38cfaab6c282ae78ede3293f84d0e.30eaf92d6671a150a37644f8d8123818.0277029f1bf1e2ff29fb2f2dceefdfff&signature=6721cc885dead6d22c1a9bf48670d9b2f43641088910238fdd72886a9f296466
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport F1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-f1.svg",Sky Sport F1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-f1/playlist.m3u8?token=0605f381b03e40ad0ba70570d8a813e49ebed51a91eb50ae77463c3432d0869d.1775368788.c0ce090ae23e65dd850463273e033bbb.fc3c36773594415cb1aec986fbf7b66e.8ab9c8e90d59ea7bf843dfc82d63bdaf&signature=7688ae8f8f91d59fd31c8c28ffe27aca6a58e8d120dc8b63bc3de5efce8d429d
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Mix" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-mix.svg",Sky Sport Mix
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-mix/playlist.m3u8?token=ae42428309a20cc33f4bc7241eb9d4b2b42fdfefdf9aa2af5ffaee2e7fb7de20.1775368789.310e8728630e98450163379593f405eb.b0a6f6ec3d96283a3bf8e871c40d7bce.1ed88487016cef7e024ced50730c4004&signature=69b7731322f1f314d1d775622e036c1dfda255d942c793f6293673d2328b9952
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Premier League" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-premier-league.webp",Sky Sport Premier League
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-premier-league/playlist.m3u8?token=1ce3c0421815252bd05034ee43ed165a5bfbfccfcc471b7c8bc33b159b500409.1775368789.fb5bb76cffc05a64bd43bd5aab8e3b75.3230690a1e0723d02de3829a6a09eac1.31a61c24fe39a8e8643a7a676060843b&signature=6e3ffe50430ec2b99832192e07215c29ecc677df68138371053d494f44b69019
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Tennis" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-tennis.svg",Sky Sport Tennis
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-tennis/playlist.m3u8?token=a0a45a437245711df6dfc34491da3cc0bd463458ccb724be4a5a9b16779c0b1f.1775368790.f6dad8a82a46aa53d6c4b7aa99b7728c.edb6086c7bac60ed8ce7144938bce3a7.335a17d1c2ebf16c0c7cc6e2021c88cf&signature=bcf0d1df18cf01d467e6c068b3bb91b18522f16da07ed9160f39059da92877f3
+#EXTINF:-1 tvg-id="de" tvg-name="Sky Sport Top Event" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sky-sport-top-event.png",Sky Sport Top Event
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sky-sport-top-event/playlist.m3u8?token=2b4868fa037eaeef70b80ef283412e96368353b6b210ebf2bb486d31ca0cf780.1775368790.b809633ced99079f873dffaa0f531535.6611eb7003f92d06a51e5fe6d268c24b.3c17d642479ebf1e5132a63a51fdcddb&signature=65a9431b1f3f0b82005101f1941cee4a050cdede22462ec8c8b2b37b22ab99c1
+#EXTINF:-1 tvg-id="de" tvg-name="Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sport-1.svg",Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sport-1/playlist.m3u8?token=ed9311653590fc97a36416770adc3d5bcb2980378d10aaf983a06ac4ea36e117.1775368791.cdcc64f06085222c70ef0a43aae3248a.accfa034eecf37a1e1a289dd5cd9530b.c879f9d16cf0e5afe5a656dabc59e75d&signature=af5a05857c02028acad7aec03fe960ad38b02858091162b65f3b81f857ea0205
+#EXTINF:-1 tvg-id="de" tvg-name="SportDigital Fussball" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/germany/sportdigital-fussball.svg",SportDigital Fussball
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/de-sportdigital-fussball/playlist.m3u8?token=97df2260016b8dcdd28aa1d8ad7c09d3361b89f87a83bf9d994cd57fdd6bef7f.1775368791.46baeab885512e8d9bc18018c176d01d.a319919dd8908e58725d9488157e34e3.67546d149c6bb4483e0944bbe8c84475&signature=e1b834a5783eb1e63becfa845c49858d354d25fcd2fb8164bfcf740c40289f75
+#EXTINF:-1 tvg-id="pt" tvg-name="DAZN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/dazn-1.png",DAZN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-dazn-1/playlist.m3u8?token=cc834a87f463b309ff6cc22b2e1b6fe18d78e21b3e506a574cd58f19faeea78c.1775368791.9a3f40a4ef9929cb74b02abd4aba4a8a.3edb902b5d736aec835c2b3999c799e9.927785a7ba05d9a1dc26c98e48fe3de3&signature=c8211dcd63d45a011b29edf5d4d94b058f513bd410a6c2677b0f0d868cfb34e1
+#EXTINF:-1 tvg-id="pt" tvg-name="DAZN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/dazn-2.png",DAZN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-dazn-2/playlist.m3u8?token=2ef841ac4aabf21609f0b341c9ba28906dbf3a828d868f52449b403f4c16db2c.1775368792.b61aa40c2dc8929ac80bbb4abc5cf7c8.f28f3f1f1d3af9b1bc50573af7b63c3b.d21a26a4f65690f5787727671f1aec0f&signature=70186e34305ed471fceca5897ec7f4382ffc17bf3e83563a0a5c5b6e1a0b07c6
+#EXTINF:-1 tvg-id="pt" tvg-name="DAZN 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/dazn-3.png",DAZN 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-dazn-3/playlist.m3u8?token=3d2f8bb3df75d574d69a713fa0dc4bbe6d2a566f4486e2d5824354631a2cd4ec.1775368792.40e78d02bd168a1b507c46f909c25774.5e855cc25c4edfb73cf018b6e8eb5a23.14ea0d85588b484132588ceca91e8fe1&signature=0366dd347a3bab7b6d3ab23ff42432df2a066619b2bf09857320970a1f4cde57
+#EXTINF:-1 tvg-id="pt" tvg-name="DAZN 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/dazn-4.png",DAZN 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-dazn-4/playlist.m3u8?token=93d00a46d70cf53907d31a56292974372e28253a480d6d11c17fa2b6f980af66.1775368793.9caeddebfd37866e5ec537fe96a3d721.6fda021627ffa4094389520161b386be.2e4e38c0a7e3bb2e91818a3f1f6690fa&signature=bb3b13942d64a08e176266e3cca5288e9c34fdb7f6d8d74e3464a359792a8193
+#EXTINF:-1 tvg-id="pt" tvg-name="DAZN 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/dazn-5.png",DAZN 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-dazn-5/playlist.m3u8?token=d0b5c6135ab4502103a1cc0363e2deadfb2602fd8fbdcab1b5c017c12e1f0dc2.1775368793.aa0ab620b18f85e8f2cf46c0995384a3.d3ff24ba5570ee15bd9cbff153bfae28.8d93f264bbd9dcc4f0bdfc7e21b471fd&signature=6adae0e5d536d3328a6b998c81a8742840270ce8df561669d49cb46d8e7cb542
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-plus.svg",Sport TV
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv/playlist.m3u8?token=113d37e661bb401c3164fff4227693572815d1778837d263004219ee2345a463.1775368794.3160ffe6991fcc1ef9a62a8c387329b7.23707423b13da31cd2b619b2ddffe294.c3d353bc9eb8b4d114047b305b7133de&signature=a9c8b5ad96f2538c5436cf8d0d17b035fa7cc6aaec7149c6c2216d2578ab3481
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-1.svg",Sport TV 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv-1/playlist.m3u8?token=936d008260f6f50bec3d6e0fc38e7bf2a7900ac94447970994b5a8e818803a5e.1775368794.54e1701cd5aaa977db0d7ccd853b62a9.89d0a986530a2ce8b6cc6d88e2b87a33.987336f10bac74dafd87177a210a030a&signature=9f8716bbf5db434a50690d54e343037b34ce6f756bf3f18f7e10d8fed544fd69
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-2.svg",Sport TV 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv-2/playlist.m3u8?token=ca650f2952e1cbfcd46ff6edee81f1c332546f8eb7dd7af3bd38dc31c633f7e3.1775368794.f0718faf58789dacd271858377f54ef3.f362ae690eaa8cd91e3ab3860adcf746.8e68e8092a60faef23726b4a79065ab1&signature=4ada4b4ef503cb965f0a32e858fa9254aba42d14809536ab2d2c409428e0f3af
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-3.svg",Sport TV 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv-3/playlist.m3u8?token=e0c11319d070164557f41c1a0a4be0af8fd5f0a76156853322b989c2a75197c9.1775368795.f23bca1bce8795e20ea993ec9e8118d8.58861da4b62bdb1e3ea3aa8030ae39d7.7bf7857a139252ff91cc1cd6a898a722&signature=708c7b3ace735b29863733547d45de964115e9fe485a11a66c65e6dfa18ec1ac
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-4.svg",Sport TV 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv-4/playlist.m3u8?token=a629f8e712ee71916d33993d10ebc0f169ba146a328e221eb18383b7cc387c8f.1775368795.bd291a22e8792c903f6f72756380e1a8.7f4402f03228c82981f72d660e7e51cb.b89d17277116f5b7589f6ee813a82732&signature=b86a4902f573229906d80e814067f7cdd28e52f566b2acd1de3df25e95f95d7a
+#EXTINF:-1 tvg-id="pt" tvg-name="Sport TV 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/portugal/sport-tv-5.svg",Sport TV 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pt-sport-tv-5/playlist.m3u8?token=b9e3ddeeaddd4c763188389b2e7badbc09306bad72d90bfb0a4e903515f36649.1775368796.ac6fcaa1c56751e1dee85cffd4b47ea9.09cf829e08c502e9c5ebc2c3644c5b65.76e8fb2d23880a4c2d886d29d8405926&signature=8e2103d6a21055ab522ef19ec648edbec06006ef69f45c8f1b328518b9734689
+#EXTINF:-1 tvg-id="nl" tvg-name="ESPN" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/espn.svg",ESPN
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-espn/playlist.m3u8?token=45fcabe888557da2836ed9745e78586a0090333006c533a2445dfeecf35c77bd.1775368796.6e95d213567c87ea48519c6fd9bfdd49.f4cefeb99c82d6c29b4405e80570f3e2.e0e0b38d0f614eb21f0b5e37bf1594fb&signature=5e45934296d4c5ee8c1b241a945c4450113661ebe1439adc85c168bd01b2859c
+#EXTINF:-1 tvg-id="nl" tvg-name="ESPN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/espn-2.svg",ESPN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-espn-2/playlist.m3u8?token=e95493a6be2636065ae581198b226cbc40980463975c37bd99a4b5126555db7d.1775368797.ebe1b131a66c4e3982c216a9aeb12693.9018e10816fb48531f589fb932228bb9.6e3888551f12222f88bb34899e1051b0&signature=df5bab1f274dfd2d177fd5f9b0ead73626f6ff245493af611c4672ebabc377e7
+#EXTINF:-1 tvg-id="nl" tvg-name="ESPN 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/espn-3.svg",ESPN 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-espn-3/playlist.m3u8?token=adae73eb92e4f7d23a21a9cf3eac2bc14ef056950ad25c2740ca5b896975dbd8.1775368797.9c35265e79254d22370069282073a65c.c94f6e5d1b5bfe1d7007bfe78f5cf71b.ad5964e788b1d2d209f3ef61c6209c13&signature=90448342b7e3a60ffbe9f7e296fc9671e77c64eef25862cd0927edf63908edc7
+#EXTINF:-1 tvg-id="nl" tvg-name="ESPN 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/espn-4.svg",ESPN 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-espn-4/playlist.m3u8?token=c1b71143187405badba993256658e12d4a5604aeec1db15a372f8a6f9114d614.1775368798.1f4a9c74ab687c5256fd6dd808e5bded.043377d41d727ca36ea0b043bcba6c54.cc55ae3a791eeb09929070fa1c36e122&signature=10bdd7741a678a69c725db7e4b5b1e9ff086f0ef62aa4e7b65a75aa8f541d5d8
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-1.png",Ziggo Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-1/playlist.m3u8?token=8fc4c40b2c8bd64e4a2ba094b529a800a8f3c353a5cdd64b55bf0a4c96137c45.1775368798.3dccaec9d34f32d6929a262a71021402.b6500cbf6c199b15fd08df4498c6a9e4.702293199e6040493c696ad62adc5bed&signature=22bbaf89e83e8e93b64d8ae0bbbd88f818aa719ab71716e951ca638bb71cbfeb
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-2.png",Ziggo Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-2/playlist.m3u8?token=375eaec7a27b7ae32a8deed7caa88db64bc0297cb55b721890f25b0dc60c2f8a.1775368799.09782c3bc39569ec7d732745cee5da74.d16c3b922e4d932d0ba8429d7b0e0ee9.c2f5fb697ae8dac4edd2a3e749fc716a&signature=66894f817cda110b601c47bb9a28f9e67cece6a9014f40e0809f74ad5b318c9f
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-3.png",Ziggo Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-3/playlist.m3u8?token=985e75ef8fefad47b32c7ca7c73264d3dd32d2d37257fac129bb5db77efa5e83.1775368799.7ffe0bee6228e3a3b737a5860502697e.544f112c97a472b6f398db194634beeb.d83c34b30271520ea1023251b8a9728b&signature=027a1dd20e35720d1105d928434c3632eacc1eb5e5731d57dd24f8bf748d82b3
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-4.png",Ziggo Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-4/playlist.m3u8?token=91a0afce0a0b46d21591461a1a7014a12fecab07608546bfda2902ffb1e5a6f3.1775368799.721fd29c20ece9197f44645c756878af.163c488a4517aa1d83be3be09c097dd3.ffc8c730646fbbb539404413178a8b84&signature=64a0ae33e8b34a29ebcef47af28809a89326c5c497809debb093fe4b3c208c71
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-5.png",Ziggo Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-5/playlist.m3u8?token=ffec7b1bd0d62ee7e9480c0d270e0345ca1e9b78a4bf3803cb5ce4c412095de9.1775368800.b627663bb415d78a4a16c5588dca4ad3.6af601201a7ae300029839cf35df0694.ea03944b6a100a5abd555dfedde2e257&signature=8b9c9ded61e75c267d93137a678b31333815d8436f9e4edd0e07559537db7f42
+#EXTINF:-1 tvg-id="nl" tvg-name="Ziggo Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/netherlands/ziggo-sport-6.png",Ziggo Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/nl-ziggo-sport-6/playlist.m3u8?token=96416932c5161a70a03113b2d9968c279cef24a4c8dedb8ef8279eb0617e0116.1775368800.298ed1b20f7c4ef3793da9cfc289178c.dd0ee456f5db43b718265216e402572f.bb3fa77e894aa89dada03b3fccd9b576&signature=31d6960a681a2f6ed04ebdfb1c21d0289901ca4b0d7f9b929531c8a70707afb5
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-1.svg",Cosmote Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-1/playlist.m3u8?token=6f03bdcb705df754fc98e176035edf6f7496239d12955c99970a16324a329aaa.1775368801.4d22558e6c2a038a2173092bddd74244.4de45f49e3240705b082cac9b078314a.8d4fd2a7b38871d510a43e1056ecfe85&signature=715d0e1f17eb37830dcea36fdf6c0fb194892efac17ccc53eca5be31dd18f52b
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-2.webp",Cosmote Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-2/playlist.m3u8?token=c7db28676e8c61e19c062a4c5090250c8752ddbd55deebc1e56fd9dcecf1ddef.1775368801.d9de6ff93d33e1e639b1c498a8351d1b.2001ab712e89703e459235d765d9119c.0e1ff2034113e42c9c423eeb730fd8e3&signature=536e16b1ab15b250d0dd510f8046ec8ee148c6f577e538b2c42f14d526c6d026
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-3.webp",Cosmote Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-3/playlist.m3u8?token=f98624c3e32953bb82755e7381e9f180966a23fa14b00b040ce131197858799b.1775368802.6fb53381866ce8d634f4a40203e9d1d9.c8e3c12f63766701b5ee592d1fda30cc.cd193dee19e71e8937615957a7299966&signature=0724a3fdfd8ad2335e192cc9d55da6549f76cf05c24ff50668a41241140943cd
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-4.webp",Cosmote Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-4/playlist.m3u8?token=ccbe3f3f9f2298506b4401da39fc95b5b99617c8e5fbbd55cf816eed117e0718.1775368802.7e4b38b0044218715dfac9a6374ae7b9.d88b85611c942778a892e54563a3e66f.60d037edbaa11e8f28db5c29c94d8ab8&signature=5c3b4d90cff8ede078c6fab22b8128f5e00c330aec95a32088146d2f2a20692b
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-5.webp",Cosmote Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-5/playlist.m3u8?token=301a4d681d9693bdc9fe0c288816d96b4b0e9a000ff6782d3d01946614736f0a.1775368803.8f3a238998681bcdb7ac65e4b538075b.3c6df8ffadab1d3f2258546ad086b4f6.67d7c03475ec58af7a269337fd28b042&signature=42ca1f2cac9f153d40d815334d02308a18942c1b99ae4fb9ba461426a344f03e
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-6.webp",Cosmote Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-6/playlist.m3u8?token=83240227f84cc264545b7c28b7b3c65287e54ea3598b452c77828f25c005ab69.1775368803.ed02e5ff0f69bf79293ae1290f9061fd.6f857c099768c430b48f3612c6d53587.b264ea4ca54b9006a04cddf5ca35378f&signature=2b34aa4c941feb5afacd890adc0659f9835f67d4d4f7c68047378d2297d8f6f6
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-7.webp",Cosmote Sport 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-7/playlist.m3u8?token=f7abb1b4a765939de417400af5ae0297b4d66d232a0a9c7339f72f9daa3694f2.1775368803.68d116562346431b417dd06839ed7df7.a0ae07489c77dfd5edab3d236bc098e1.18e96238c018322825e701cff1584f32&signature=432f080eac0c9526ad61d949e431dd7e41050139ae499b59aaad1553aa8ba3de
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-8.webp",Cosmote Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-8/playlist.m3u8?token=71ca8314bbbe580ed2bb3a75869efbce74a59f0f56a7d5de6b128d37d79d6673.1775368804.5e18e316a680e3481510e35186df92f8.882c749ae4705bfe12e5f2ac849b11e1.86d997882ab95959b9213d59ab296373&signature=496faad153cc6ccadb84a0cee0c1e169bb3708dcabab39e261b641ec76f1e587
+#EXTINF:-1 tvg-id="gr" tvg-name="Cosmote Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/cosmote-sport-9.webp",Cosmote Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-cosmote-sport-9/playlist.m3u8?token=84e6adcdb396a8b1e87145ca45ae4aa8cb07020b88a622257048a556298ad17a.1775368804.cdedbb5e662607973b54fac2c42d3a48.c3b58da9ec351cfad8583bdd1c377c7f.a0d3723ac408d1687e21794cc2d9f99c&signature=9bd98463243f5527108476029b55f8e108f993901b1a9b6a64c01a7451dcfb41
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-1.png",Nova Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-1/playlist.m3u8?token=23fa07d02690640f1c8ab54bb76c084536f3b0bae041b8d5908e12379c38ef91.1775368805.566b086569fb79bc51d8991e25244022.b9635da4950b919b3b231af131362a30.240f35db522bb8a9ee426526ecca4868&signature=66aa8798c1df173fa54ffd71880ed090e9fa4d0b1500cd2cee16d251f170bc93
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-2.png",Nova Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-2/playlist.m3u8?token=b3cec1dc8baea9666d181e83f99f3e2fed03977e885575e18e086f12b94e39de.1775368805.a8aefd131dc5c0a1d892013aeddbe445.5422c15ea99d9a0103b64c2a59d1924c.1a48bba00241362e73b62691556002f3&signature=564e77af2c075373cdd270645b3e60748acaa4c87d98ff781e775ac39eebaaab
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-3.png",Nova Sports 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-3/playlist.m3u8?token=4b562474cff873579259fd76109b1f6df8f621756bbff3f40e0712ce028d1a20.1775368806.affe898f4b76812044e0ad998bfbc560.96889acd449fd57f6cb546d01cd37bb4.aeb5e21f62fd573733471291bc76bb18&signature=251a7cc7f3abc473264ff36e6d5f847a8e9d3122e1bae9bcadac39c1288f8a48
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-4.png",Nova Sports 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-4/playlist.m3u8?token=80796f39f080dc420fefa20ec67fa4feaa2311849b348415a5d6a2d30a3dd3d8.1775368806.5db4878146fb93cba41f8d58fa72d17a.b98625525bdf8ef437f7b75def681b47.bd8ec3baae14b87ef50ab7c496a57347&signature=fe21970ab6cd121689afe6c3058228e97cefbeb961b317c6f99e6f0dd63838a3
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-5.png",Nova Sports 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-5/playlist.m3u8?token=2afef8412683c9e59c728f51bd3f0707bf277293ba456781a3fc4aec6b7ad822.1775368807.eb2452d9a0a72524776841af7ce95852.e07dacc743f30dfd35134e10997513db.4ea98701898021ac55ad078f51d16722&signature=5a0fd3be324de7b2c5fa87b86c3dd55db20df5bad8ae85f8864527a83d495a16
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports Prime" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-prime.png",Nova Sports Prime
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-prime/playlist.m3u8?token=981ba8eca12cde9a13b215e1f4808554d2bf5be9d049a669b0133a9e53d52cdc.1775368807.bf3bdacbd9def9138c8089212e85c24a.c08e5858d87a78ee7aff071dc29e8e1b.659e166cecec53393f0819cb9ce835dc&signature=f61b136be56bb84c802cfd30baadc1273bcbb6dc830d7c3ef3d71ae2bcbeed66
+#EXTINF:-1 tvg-id="gr" tvg-name="Nova Sports Start" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/greece/nova-sports-start.png",Nova Sports Start
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/gr-nova-sports-start/playlist.m3u8?token=edcd1e883ceadf3a51abc19b396a9c5f922e5c0785d6c92f7e5c7c7070818a8d.1775368807.96b4de3a22a46f97a5026578fe71fdbd.66e774116cf38a2dc376bae00fcd1d1c.41db4512e4367639c48cfb81c0228176&signature=8f3f604270491a482a1e370e1aa4b2926986ee4945099f1c86769075b69db983
+#EXTINF:-1 tvg-id="dk" tvg-name="TV2 Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/denmark/tv2-sport.svg",TV2 Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/dk-tv2-sport/playlist.m3u8?token=1cff65bd0172e237233c22ffdb9dffed0bac736e6d3e94c535b14c1acb9cc075.1775368808.77f51ecc49e797799ac439c51bac6f72.756e9d8937c1189451a0277363280242.7eb7550d5ff0d551079a401eb57a6a9c&signature=1981e99d68b32cd05c0d9f8452f7b4fa3faf0b98a505b01ca3e9e1c16f41f13e
+#EXTINF:-1 tvg-id="dk" tvg-name="TV2 Sport X" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/denmark/tv2-sports-x.svg",TV2 Sport X
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/dk-tv2-sport-x/playlist.m3u8?token=8684ecf5823a865c3045288ebc2621c96a9a91dabe2c3185a43bb3de70a307e4.1775368808.6b95b15d9e1e601d109163d2eea41242.3a4a7e13523ce122d8b4881813db2f5d.3d00ed8aed5bb7f456bfb84a7144126c&signature=06536e4aa7b9d50b39dc769a886bda9498aa520bc0956066207a0ff1e7241839
+#EXTINF:-1 tvg-id="dk" tvg-name="TV3 Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/denmark/tv3-sport.webp",TV3 Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/dk-tv3-sport/playlist.m3u8?token=eb92fe8abb9070101a2dca0aec239cfdb731412c701cf1faf7107e95f26c2e6a.1775368809.9abf81428588295b14af5ed63fee191c.f5d97951d752f292980ba3ec26660f6d.3408bd6e8c48d2662b82ac98cad805f2&signature=a1d2e779a2f91ff49d517e6ae68f81cd32fce844d09d8229c5ebb3fb38c5ef7e
+#EXTINF:-1 tvg-id="at" tvg-name="Sky Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/austria/sky-sport-1.svg",Sky Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/at-sky-sport-1/playlist.m3u8?token=9865dbd615590f9bcec0276a9dfa3d22c58a3709aa4c02568cee7c2d94ae864d.1775368809.8dea5a6bf20666a454dfbf74828adeaf.d338d1e517143d8ff97e6f5c28f6dac9.7e8031c0b1e986a15c4d53c41445746c&signature=c273575211eb960491d61059a3abac4f50e33c1f002ed05752ce363170c4c40e
+#EXTINF:-1 tvg-id="at" tvg-name="Sky Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/austria/sky-sport-2.svg",Sky Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/at-sky-sport-2/playlist.m3u8?token=4f02d2a56d072ac935df2291e1d931cfd9028409c8cb3d1229c956bb4be069ac.1775368810.43c5f424c6b92f07b5455c6283a93c47.60091b10ef9f816357ac93742383687a.6a52500534ea2297e93d97f17d3a02ae&signature=f50b39d1a3cfcfef42e57f74fc6f95dfa0ea35ea34426f72157d1accdea06a5c
+#EXTINF:-1 tvg-id="pl" tvg-name="Eleven Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/eleven-sport-1.svg",Eleven Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-eleven-sports-1/playlist.m3u8?token=fbb091d64e3c6e69c5ae418ca33b078402c97a1c0274f92f868a9d59acb145c6.1775368810.66d21f1df207b2cf87215126b40d8c70.9bdb5ddefe6cfc5ee7777e24847a2e4d.a79c5af590670fb647f98257f58fbb15&signature=33981fa65ac5873010d2a57e3319d131aa0483d92491979f7361fb31ffb2b87b
+#EXTINF:-1 tvg-id="pl" tvg-name="Eleven Sports 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/eleven-sport-3.svg",Eleven Sports 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-eleven-sports-3/playlist.m3u8?token=4e2a65158ce7d3a37a5691ecaa0931512ca7a967da63193be02cda5988c7fe55.1775368811.43e5e4b312faae6ab1d6c8440111aa81.e5b9a72f4b8f6a7a63a507f968c5445b.129b6406612ce695fcfaf50e6fd6a0eb&signature=f55c7cac9538cf7696e632a542966eab8e0d4329a6658379686e879b21db86b3
+#EXTINF:-1 tvg-id="pl" tvg-name="Eleven Sports 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/eleven-sport-4.svg",Eleven Sports 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-eleven-sports-4/playlist.m3u8?token=0170c1aef4c970d7fb2e7e0f4f04fbf928bdc4cffb9202335ebbc0c3a79a325e.1775368811.dbe8d0847fb2ec503ecf858bd084b5b5.8f578bdec89ce94ad17e2842c7d93b25.ec793e34bc924885d3cd47845fca502d&signature=b91435ca37d64444fb151f21e1957a88ec4c386103cbf52d8a147351442f2a71
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/polsat-sport.svg",Polsat Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport/playlist.m3u8?token=768fe2c8e5a46f7ae7108e0110c87bf212854ec3b19746c9ed9f9ef622b15af0.1775368812.b2c238cd83be631317a2076e1b3ebbb6.e2978d912c4b1dcb70e7bdf302bfd5e7.5fce1201e1534ff33ab2a281fdbe28ad&signature=ee464d9375ca99e813b2d9aea163b26a775b92d5f4e487210dbad2d9ce768d3b
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport Premium 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/polsat-sport-premium-1.svg",Polsat Sport Premium 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport-premium-1/playlist.m3u8?token=e1767fe07a28c42202a5d21c32e710ff923230e4397ee8b9b4b1a1d620374c5b.1775368812.92882d6f310b7c138dffda0523a47ca0.9b30b87a15cab3598124f9994cd6de99.0d3c8d7d2f52aad3b9cf7514f34f409a&signature=117073120639b9cf35a718085716b181cc5e26e29a9f011ea02189b175e16755
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport Premium 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/polsat-sport-premium-2.svg",Polsat Sport Premium 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport-premium-2/playlist.m3u8?token=96c2c721af67555f31074ab2091a3eda89b9f062e7f123f3524ae38ef7394b2e.1775368812.dfa4bd2e925e0b693ae4124687286534.eb751073299d0bf94d2fca6d2f940425.83ebc37e3e6997c7706581e9ff5fb0b9&signature=219cf28f5356cd0fadd533877a2ffdb5409c97477f2e7d924498258171bb3e14
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport Premium 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/",Polsat Sport Premium 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport-premium-3/playlist.m3u8?token=f9ebd771edefa66452574812c2c38ca7641fbf66cb1f9fb7c437d07919eec9af.1775368813.dffca3d373cfa01f8a1a600699a03a4d.b562e62f80e63147b8ee771425434717.5432fb4e4202958c8118221cb0b27a07&signature=3a6c6a5554d75f38c98a854261db196c9017a7967d1dc35b44aed49aff21873d
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport Premium 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/",Polsat Sport Premium 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport-premium-4/playlist.m3u8?token=9d2e67ec8903150a400888e6661adf0b9fdc1a2941cdc3af3fcf6cba411fe70e.1775368813.55fb6e7eba3ab556b2a029ffee00ecb4.61d9f4bf3c8f562009286ec6eaaf6a4a.c279b670ab2faf0c046c7d2198712e01&signature=dcc412fd35268f0ac2d94687bdcb920f7305f3e797a2abd60a11facb14001a9f
+#EXTINF:-1 tvg-id="pl" tvg-name="Polsat Sport Premium 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/",Polsat Sport Premium 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-polsat-sport-premium-6/playlist.m3u8?token=133ccc27cf33bfe697fba3a19fc550140a5314e527a96f85d69c2148dcd88870.1775368814.588949043157897dc4a987065d1ed544.64531440c861888506718db3c831d95c.c610c46b739b19abbd69e37636983a87&signature=94c547f7f8a093dca9cc581f9abc0b1a6f286f9e0dd5181312642cd2074e9158
+#EXTINF:-1 tvg-id="pl" tvg-name="TVP Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/poland/tvp-sport.svg",TVP Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/pl-tvp-sport/playlist.m3u8?token=634c8556cf9b1d6e9b167365a1c9a18f4357612a15f62b4cf3e7f634bcc87f92.1775368814.1eb61009d82d8d9f446448d3a024da4a.e06e491c6f1a7480f4cccdce9a7d1ff4.6c6260428d6971eff9b269bdf00c0840&signature=5193961dfb6132750d2fff6b5c82e3a92191ffc7d24305bacea64c7536a0b21a
+#EXTINF:-1 tvg-id="ru" tvg-name="Match Football 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/russia/match-football-1.svg",Match Football 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ru-match-football-1/playlist.m3u8?token=a1a6eb1e8aebad450b2fe6cc740627d908a6ca6ef3bcb60d834b8474d8b5ba9e.1775368815.cee0116b848a2f4674b34003427c58c9.3bde46c9a01048c81b9338c1388a0edb.ce0a27b669963a863a8cc58046c39681&signature=ac8441749537c2312bbe1b59c22446fb995f9d40fc369102a7357c8ae322cda5
+#EXTINF:-1 tvg-id="ru" tvg-name="Match Football 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/russia/match-football-2.svg",Match Football 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ru-match-football-2/playlist.m3u8?token=655aae7bf6143b5855ccd526222dbcd57c7e471b1ba9dedbd73df61ae9f697c2.1775368815.7e78f8ab7c49d643ff0c00f2aef0d016.c1483595ada6e65ddc5165c84aab90f7.ca3cd9d5f5221949eb471d77752cef0d&signature=208cdc09174b7d2b6c34a5992c6eafbd1ac3a6f3a540d594e503fc7e48c16067
+#EXTINF:-1 tvg-id="ru" tvg-name="Match Football 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/russia/match-football-3.svg",Match Football 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ru-match-football-3/playlist.m3u8?token=163ab7819b691bc6c0d302b3f5dabfebe7e1cc423cdb44a5ae6daa5285527fb4.1775368815.f8c4923c31070b5276e0246617abcfd0.c31be2dfe9a1a72ca6b16310f234f317.332109961ad0b74c422afcbd91513e8f&signature=80a431afa99cecf7b6bd58f1a2e95d8b23829cfed8610061725642cdc090b2f0
+#EXTINF:-1 tvg-id="ru" tvg-name="Match Premier" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/russia/match-premier.svg",Match Premier
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ru-match-premier/playlist.m3u8?token=9c57db2ed198ed73b6241930fb5167e4f2af1e32532986bfeadce07f594e8467.1775368816.09710741d0c7efbe75c90f7f9d84e442.7f4ebd2f48466b577c3c0e7df2a6f15c.7e5db973e5352e40b0eb2bab1e5b814f&signature=281c3ad9398e538f135efcf0c9fb7ecb2f3e4bd7eee10fe942cec6733501a907
+#EXTINF:-1 tvg-id="ru" tvg-name="Match TV" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/russia/match-tv.webp",Match TV
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ru-match-tv/playlist.m3u8?token=d854be095f81487cb80cdb47a8251a72369e421fff28b1b2f7329f735c5a0137.1775368816.a5dfc59cb33e9be4c7f22f9c3b626112.a1a307bf0c3615f99f01ce7e7eeb985f.e5f1ea47da6e6cf6cd360f67989e0292&signature=2e8fdf7ecf3ba91f3fc851f827f2ea03f594dda5209246e6666589188b32858a
+#EXTINF:-1 tvg-id="bg" tvg-name="Diema Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/bulgaria/diema-sports-1.png",Diema Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/bg-diema-sport-1/playlist.m3u8?token=9054de0adad67115cc134d2ba20c4e2922b3b6d96718d0004aa7b0caec095388.1775368817.97918e5be65d1f6bc6887337cdc6c2d3.a2e95495a995858e6fce0dbd59df5cef.15f264a100b8ae847b802e47e9a31b89&signature=88d2a95d49fac9470ec6ab97c835f534d5a99cfb5a2e308c29e12b4f0d2456c7
+#EXTINF:-1 tvg-id="bg" tvg-name="Diema Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/bulgaria/diema-sports-2.png",Diema Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/bg-diema-sport-2/playlist.m3u8?token=8b4e3f9c2b7f89c9d3b359659b84a19b142b2f11b93568b46e8a1678e9934625.1775368817.0430ed62056833871d21a7dbd737f749.7338eb6249a2c8a6bcb36285ba6ec459.606036b9f983386188d605f7cb64c2bb&signature=029da7aeddf83943b5fab836022bcbc2e643f4d70062f2f8fb37626647810536
+#EXTINF:-1 tvg-id="bg" tvg-name="Euro Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/bulgaria/euro-sport-1.png",Euro Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/bg-euro-sport-1/playlist.m3u8?token=8c48d13dfa4a5e2bc34c1dfdbe6ea49e43e0c82e10cb7fc21aab41f7a53108db.1775368818.683e8767aae97fa48f0c0378a464d74f.7eba2a3d39fd1c5c1104d72d6df11848.14a74f3252318d0cccc86ea0e46197ee&signature=a86b01c95a26531533def455d33799b26d11b0e16572b61e67f11e350e4191ec
+#EXTINF:-1 tvg-id="bg" tvg-name="Euro Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/bulgaria/euro-sport-2.png",Euro Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/bg-euro-sport-2/playlist.m3u8?token=dd6ca02f6eb00563619c2a3aca5c804c6d9466fede507984150e7acdef1caf04.1775368818.3187a4c47ff980fa084c56f0033c67ea.752c06e7ff538254c8c98c4a21f8d0a7.462d313b7e7623f9baef010d732f05f3&signature=5c7a52fdaea5a5eac24faf8f3a3c245ee299077378ac0319cbfad3a837349c6b
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena 2 Premium" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-premium-2.webp",Arena 2 Premium
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-2-premium/playlist.m3u8?token=1a048695d0407488444dd36e20887708bb7e0044d3d672186425dbb8b46fc602.1775368819.cd3506946d75c70f420bdff991605800.05d78af3d6788e70100f91ef99855086.83d9d7c29f14fe533ca73ec4912e949c&signature=7f3db5b9cc4812835a13ad41a2f1106d2bb90b1670bcb7b3f284447d2986df74
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena 3 Premium" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-premium-3.webp",Arena 3 Premium
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-3-premium/playlist.m3u8?token=76c4dd1d1375859bb0aa214072b977005157b8c8b887989b4ce77bad63444f85.1775368819.90fc840f304918fdda28558d0833ee97.d764c942626407f6d69d8016e49dc090.67fe9c2a2f8dcbb19b261b2d4ddadc88&signature=769990f2ba3670963e50fe73a194a4c72236b05daa455df3632e50e32b108ce5
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-1.webp",Arena Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-1/playlist.m3u8?token=dc181b10365eeda8022fcb1a441bb4fdeee2c7f45894c83e510674503755aa58.1775368820.fb6dd02ef99d9c2f67ae21a065347c41.10d2aa28f7693706cc23ff8c4b595c9f.ab93e88f5031d0cf0a2b741dcc43b82a&signature=e49119ea3dff3bb23a4e26b498e4306b2cace86454deda80af069ef3ce620f04
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-3.webp",Arena Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-3/playlist.m3u8?token=832278e40c656527dbf6e59568d2990d5bd97de92325de5b498380711e231b06.1775368820.c44cc704692ff8fda98ff3da4da34331.04ac24130cbcbf102658aaf532e5d5a5.c6d3b0fda207e4de190840121be22e40&signature=9ec1f77dc2875323c3028b6120c9ff36ea0ea09d1cfe1c802a834a2199854933
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-4.webp",Arena Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-4/playlist.m3u8?token=f829329feacc840501dd1f2269eaa905e5b3e0627c48e2e84eec0fa02da5ec07.1775368820.d6dcb92e8b0b33b826f711a82e5f2b0b.efea69871aa075d0d6a7bb4c6ac227cf.f64bcb285c96c1deb963757537d4d495&signature=336e274e96193fe4603730973b0ff230d386cccb7c2cb89909971a80fe8654ef
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-5.webp",Arena Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-5/playlist.m3u8?token=6b093c827c1cff53099d5120fb3253d0dcbe1031e86bbf14916a874f8656724f.1775368821.08553a01dcbabfa03a5ad9b2ebafceae.e46823ea131738b1b544fea758c73c2e.ac1a50163b730e3326ac638ba73bd23b&signature=ea2e67b812245211c4f9e99f98361c1bc78b9b2c25c4280ba4a73c671a0aedea
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-8.webp",Arena Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-8/playlist.m3u8?token=369891e85c113435b585a4376aa076dd02fece088924505ac55cec077c30953b.1775368821.f6477d67f44465a3409a15888dca300b.8f6300f6b10be742532a53d09952d6f4.8f37787ae8d541bc2b67e3976c5c1527&signature=819d6e9050b80ef65378d7da465df10c5e2caae30ca723707478e443d6553eb7
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-9.webp",Arena Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-9/playlist.m3u8?token=6a27567679e0b5708dbce50eabc1eaad80e63a1213d8bbec2336d0c475213874.1775368822.73c733d8ac02b51231edcde1d49eeac7.3f74453e473a915218c6307109a0bb64.fe4d2f9c8f12f2743cf09a3b43eeb30f&signature=f73820dae3b61366b028937f4f33f952f7b028da7806d19569c479561fa2adec
+#EXTINF:-1 tvg-id="rs" tvg-name="Arena Sport 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/arena-sport-10.webp",Arena Sport 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-arena-sport-10/playlist.m3u8?token=bcbd9d5e81e6ed623b32ab663c30f84a4db0eb9271e6a2d21ad924a832340042.1775368822.8a51e5d161ba56e69723a903c132123c.b15d0cb50244e10a7d496b52a20ea4ca.29f80a924615d94cb925d72ed07b0e99&signature=399f580831df01e3bac094aeb223fa7081876f65d8930ad9738ef01b430f5a8f
+#EXTINF:-1 tvg-id="rs" tvg-name="Nova Sport" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/nova-sport.png",Nova Sport
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-nova-sport/playlist.m3u8?token=33827a1d239f435aad525ada6c691514dd24189fc4c287000f712d628b88b483.1775368823.75edcbc745b86abb2f05691567f39974.f738926d53b926e6d1474dde40f17f59.19846b12740a4eff204fb110ffb1b9da&signature=a764765c5e0bbfd23e272cac34ea6945801f9a6ee116fd26ad48e7316689daff
+#EXTINF:-1 tvg-id="rs" tvg-name="Sport Klub" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/sk-hd.png.webp",Sport Klub
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-sport-klub/playlist.m3u8?token=6f492c2bb3080722ee87b3bb03be40a1c3e1622fe5d6e512ffcc805c4b361d6b.1775368823.c0c6d8db983ec9d90590a82e33305254.824369f8dd1bb547351232bbe650eca7.4d045ba592bcde5bf0a66d65edcfc68a&signature=0f7c5aa8fac499e941b6ff754f9fe76a79ae4b8ad123cd53ea4a2e5711250e2f
+#EXTINF:-1 tvg-id="rs" tvg-name="Sport Klub 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/sk-1.png.webp",Sport Klub 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-sport-klub-1/playlist.m3u8?token=70e46a7ebd5e8b729d3b85799a54307423824ce0711646338530336818395a0e.1775368824.31199f64164b69213d93ccb136eabc9a.d9129bc4895a2390d87d6f6cd7fb0b04.d939414904340bd429f5ff23561d8e7e&signature=124e8f481cfa68a71b166ee23c15a9f49f465d9319390b70e319c00d6eb6a17e
+#EXTINF:-1 tvg-id="rs" tvg-name="Sport Klub 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/sk-2.png.webp",Sport Klub 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-sport-klub-2/playlist.m3u8?token=99d6364b98543ba7b331380b8649201869371494e8cb1ea5484e5f98c32263da.1775368824.f2a416033fc688c42022a98d65b3a7c4.ea4dfe493e3d672b91d47c7a6b447243.af0630ee1e639c7a887436caded4b405&signature=99ec7f508e0758b19de9055e6af25f7a769cda4b5c0dac6ee6481a8c89d8ca4f
+#EXTINF:-1 tvg-id="rs" tvg-name="Sport Klub 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/sk-3.png.webp",Sport Klub 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-sport-klub-3/playlist.m3u8?token=38ebca0fd9ab6cc2e43009bc86eb45e331c9574f60daa7602e163b24a0f05ec7.1775368825.276a384b4c5c10b78b6e4dcd88651d5d.ea140060b206474ad0095e72f4278387.7a697ee3629f014bbf0d27a633c82403&signature=d5b4015e8432e8cb79961f14dc2f64cf8db0b7f1592c9291de517a5646c07f24
+#EXTINF:-1 tvg-id="rs" tvg-name="Sport Klub 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/serbia/sk-4.png.webp",Sport Klub 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/rs-sport-klub-4/playlist.m3u8?token=86165d3c3b9dc57f47ada1651f5602b84df2afcf147e3198a5ad36d8041a231d.1775368825.bc5af36177c2d2358a0dda141c58ca29.228f038ea4e776bd3b72a11eee8f5950.29efa40b2eb980dc1991cbd36c3ca318&signature=722021f7b743e3c16d3014f824648d1d6cb1b75d6b2657a5addd376e587e6777
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-1.webp",Arena Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-1/playlist.m3u8?token=90a5f65d04f8a4d23af4d77aae64d84fc037c10928bb002ad8067948699c7471.1775368825.1eca67c81cdc2d35c7a1187f3de744e5.6a411b527196329336b135c5be2660fe.a3e15a61c68babbfb2710b8169a45c8d&signature=9a7b9458e6af2fd64519eee853aac60bc381583b69db22647b8f2dbdadb6072d
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-2.webp",Arena Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-2/playlist.m3u8?token=d495887c09d0f1774998b533da2cc3b3c6564d8d76f8617827ee5000b8ea15e9.1775368826.f036720c21c28b9653c2da752016e7de.e740489563b244caeb9d1fd7b18b9ce0.e7807020e7352ec094941ae660f065c2&signature=a8c2ca48bba81accbaa2db46c6d26803ada54190227e5ce814c6a90817d5dc26
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-3.webp",Arena Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-3/playlist.m3u8?token=5898047fae093af1099ca2d900a7363f95aed1cc5eefab7e4e0339eb4e987def.1775368826.def816b436c61e0906cad3a1e43f2ec2.6243f00c907bb776b5a9876c5797ba48.ba2b7523235fb5195ee8a5e402c2d80e&signature=3503aee4ec5c60227751c2d1ad0268f158f6331f83e1fef224cb8e76c1b64e63
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-4.webp",Arena Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-4/playlist.m3u8?token=13bc1217d65ed049447f783c08fa6cbae6f7f54ce8373d6301f3afad1d8cbb79.1775368827.ad3522cca0618e922a77465c0f3cb08e.c0e5341cc1ecca48e01772fa9f18ff81.7776a22eaebcfca2f8a5f5d5f7fe7d63&signature=972dcc7606b4725e886b3daeae6b52e1953f6b24f664112b204a3b4e75f24704
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-5.webp",Arena Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-5/playlist.m3u8?token=d7d97548681149cda47ab4740a20b6160f8e943224f7e9aebf1c7fe2c43d3ae9.1775368827.5822853908e0c2d836c9aa7539c13a32.584211c16e5fd65db5bf81ffeb218de2.1bfd7eb354180d5d296321583324033e&signature=bb395d44e70ecef242a3de9feea98e3b3a62e99a39356b73a74d88f861a8ee87
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-6.webp",Arena Sport 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-6/playlist.m3u8?token=ea446e86880220e753ba7075b6e29b0d0ed91a0030809777654d6ccb6e008b18.1775368828.315f82e8b8b18d6f3be76553c3682163.26888dcc483b03aedead3ea347e839ab.e776d43bf942ba2824e6e9bcbc3c4bcf&signature=faa3f6dc8d9df0627cbaac3c47cb1e863d002dc5432ef56a2c3eb58fb453a970
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-8.webp",Arena Sport 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-8/playlist.m3u8?token=47ff2ac0a6cef5a597a3919b1395a9c21ed5a3c9de74443303b6aaa97c8ef0df.1775368828.782872285e151ab66c987e70ab76cacf.c1766bac7860c9003c7e9e5334f5a579.1c88bd6617d323c179a6a498809f52c6&signature=cb8b54b4a68f48388ffdcd07f71fd82ad41157aa98945c7265eca542ffb84a50
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-9.webp",Arena Sport 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-9/playlist.m3u8?token=37aaf65755cbe2a14dd255ebcc28a2fda2904fb0e116ba58302c1fbfc6ba2247.1775368829.52913a76945a8484b4a508b459714af7.f67e9cbe3110ab5ced394c3e1d2a67e6.46a127a70a8d2d73499c4016c7d1ae09&signature=3d36c446994d282629afaf5bb880fa5e3b9d252c557a22fe7c28bc6742aacb0e
+#EXTINF:-1 tvg-id="hr" tvg-name="Arena Sport 10" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/arena-sport-10.webp",Arena Sport 10
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-arena-sport-10/playlist.m3u8?token=118d7986743a54a0b0f1a1a6ece46351cb8f7d7328e81a84637f33345ece64d1.1775368829.a14c3612e6895b065bf62807d2675b6d.86b0f629f2b6fe87e84572db823aa448.32ddc35b9752351b4bd5cad7cb9c4563&signature=834a849e74231f25898d6ab8835058177ca3aa358713f0abb37b2f741c137d52
+#EXTINF:-1 tvg-id="hr" tvg-name="Max Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/max-sport-1.png",Max Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-max-sport-1/playlist.m3u8?token=87a8bebb8f1459f69d5e2e009087db0a75321b2d89acba026f9da2c0f8c546c0.1775368829.851138fae6bb154ebf0fc856b8935391.e7ec1806d2e2fc2b01ed105e6e5d5022.3fe10d664115acd3cc2dfe7a52257bf1&signature=362485c4b1c1446d854fe6621fa5252973093354f5fe0995884cf17b9c47c6d1
+#EXTINF:-1 tvg-id="hr" tvg-name="Max Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/max-sport-2.png",Max Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-max-sport-2/playlist.m3u8?token=962a8cdbbb6fffacd3f26fb92d5c9e4cb2a06e2186ffbf84f0da536e33f76993.1775368830.91ec960e3b9d96b56fa4aeb4779455a3.e4c4530cd60a144800b13b48b79e318b.c9175ccdb6661a55f12d04f480451f62&signature=4e9d4691079d1040d916b24eb4abef0ffd5b36b9395f0ae49db901b40cbb0201
+#EXTINF:-1 tvg-id="hr" tvg-name="Sport Klub 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/sk-1.png.webp",Sport Klub 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-sport-klub-1/playlist.m3u8?token=6b5b0a332d496c34a45149bd566c7a21e4996675cfbcbde405f68e7eaa35ed63.1775368830.0a69de8205afa41819bbab1cb7739650.0177cb0e591101fdb75d22e807d50ee2.df6db3ed0720c72f64a9bb38fd71a3d4&signature=82e88046ce2d2d88f9e7ce09b156aafaeae0a1f82a12667cd9c98381591a93c2
+#EXTINF:-1 tvg-id="hr" tvg-name="Sport Klub 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/sk-2.png.webp",Sport Klub 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-sport-klub-2/playlist.m3u8?token=007d03670864a0cc8e5f773efe647d9b1fe67862365b50dcbe20f8b65de3a803.1775368831.191bb8e2d6d5b321ec71451e0c854977.bee8faf34a4fcb65bafc900af3bdde55.f15ac1079b9749fbc9c53d6d89f957d4&signature=205d48980632427a664fe0bf29ac46dccf2817cb2b0a8f72f1be6243b712fc3a
+#EXTINF:-1 tvg-id="hr" tvg-name="Sport Klub 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/sk-3.png.webp",Sport Klub 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-sport-klub-3/playlist.m3u8?token=aebde4d4ca54dfe50b84803f45afe2261443b17ccc56e9f39af5825ef68191c3.1775368831.71be8c7217d89a0ddd424be6c523b967.38a320cac2725b6da656335f18cca56d.0b17b68efbe2be68b20d1b441377f2b2&signature=787f19a08d7ae5c0569a0dc8f2e652fdc9d9bab37227ec81365defcf7f629d0b
+#EXTINF:-1 tvg-id="hr" tvg-name="Sport Klub 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/sk-4.png.webp",Sport Klub 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-sport-klub-4/playlist.m3u8?token=3e4433b846298147e2a4c200732e014afba6d02554fd8c51cb1c817a2dd53ccd.1775368832.4d0aca4239ed6a4fe40a1bd0a683d184.c64cc45f645fe70ac33b3e45ef50f8ac.1e2e8074ac5ec581c1d743c6ce2043cb&signature=6f4abaec675ce644d4cdabf880a143b56a047db4c99032d70a3d76d50a66ff1d
+#EXTINF:-1 tvg-id="hr" tvg-name="Sport Klub Golf" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/croatia/sk-golf.png.webp",Sport Klub Golf
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hr-sport-klub-golf/playlist.m3u8?token=079c2f3eb6e090d08e74fc40e4d4f236bbb1115ed95e9c28a165b6c40bf12efb.1775368832.ec01d1873fdd861a98e23895417e4b8d.09221ba3ca1b658730908e279064496f.7397ba70966267c3c6e02a784b8f7e23&signature=8e546e639c03a1eff1c9178a44ac76c89c8bef87e14d7906427c537ba8fc4b43
+#EXTINF:-1 tvg-id="hu" tvg-name="M4 Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/hungary/m4-sport.svg",M4 Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/hu-m4-sports/playlist.m3u8?token=c453091c8daa7625a46c05c85caf4735bdb56dc055178ec3ab74699d92c019ec.1775368833.2fe7e63e324ea79fee8da3b15ebba745.1fdad8cf37c7e119a4768b2352112a95.ab53cd87048a49b6f0a528582543a1ae&signature=253691ea86e1e5036c74e04990e755b6504aabb855d7c33607ba7f108820ae6d
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Football" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-football.png",TV4 Football
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-football/playlist.m3u8?token=8d1fd9d60a4fad9e4c0e3f7a29f6f560dde4b8de369f86dc54571b0131b0d835.1775368833.63ae3116b86b29668252478321400602.7fc69fccf3f31fcf93918902bffa0bd5.44c674aaebad6bdb323e62626c3ac25a&signature=b93664f779f2b7bd1cde94b521a8c6480e8e041a0ffea27c59c937a6022c242a
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Sportkanalen" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-sportkanalen.png",TV4 Sportkanalen
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-sportkanalen/playlist.m3u8?token=caadde4f071ad24d2a4d86a2bb3dff3dff6d195e7cb8f6faf42f73e4f768498a.1775368833.6676cb87f40ba34bb3f073e69a879038.a1d0dd89c1e14791558d4c14abf93e0b.021dc4cae87142c84fd1d2c7d37cab8c&signature=ef05ed9dd9349c38e083927efa2d7dd655d6d0eb8270570bba43b3536500bb20
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Sport Live 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-sport-live-1.png",TV4 Sport Live 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-sport-live-1/playlist.m3u8?token=d2779773095eede85de61f33b3f2937a7c15f5bd5cac191d8920d552d664a136.1775368834.4b500ffba4f0ceef2d41158942c50aa3.db820976c750f8a3cd43b0be5ea11c26.447df279840bcded2fd50bf557e1ce11&signature=13c1bf4d028b156bf8b355040965818f1a217c0658ec1a6d779a096948a90372
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Sport Live 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-sport-live-2.png",TV4 Sport Live 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-sport-live-2/playlist.m3u8?token=e46196782025ed8e7ddede993127dc8a83fb995d38c444bca2647ad812e95677.1775368834.65c35b77a193a4a09d4ae622890f8d40.7fe8832a34949960d9b5797b1916385c.6d105ae257a088a4e1b10048a14d987f&signature=174ae4a63314c0a845a346bd2f4fd9773611918a9385a6411d5b5b00fabbe637
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Sport Live 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-sport-live-3.png",TV4 Sport Live 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-sport-live-3/playlist.m3u8?token=eb84c4ebdb240362204f73407981c18c7a7d7596e1970ea79c50606668467873.1775368835.7b39a85e6bbbad0c8c602dd6ee0cd223.4f56f1f80cdcf9ac89726ec692759533.177e64e15557a861103281a551feb61b&signature=e01bb33c684c91ce056ff6f8106791133c271a76a0b1d4b09c6badf3ca86a6d7
+#EXTINF:-1 tvg-id="se" tvg-name="TV4 Sport Live 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/tv4-sport-live-4.png",TV4 Sport Live 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-tv4-sport-live-4/playlist.m3u8?token=46f13c50630370937879e8b5cc9453bb9ecf027eed15c8300dc0f8b8f935d3a2.1775368835.dc22932d41a19fd4e9aa01653ac5c95d.b30c3044bcef3008f0ec23bbb2efa159.9a2d80df5bac36f7b951df4d960b8b5a&signature=875df7617c044d1783de7c431270d26f9449d0124b4f786e75a53beee17ad337
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-1.png",V Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-1/playlist.m3u8?token=a5ba098568c72cf61fe8ec724fb49fc4a4fe02e7d9c2345558057c90520ed3e9.1775368836.f961f84e0439bd703545f3fbd91693d5.7c265e441382c783fdf81d2a3bbaeaed.8b2167cc392ee8b3a9d2a1081891f973&signature=bb8f45622b2c2d2c9e2de28cc0143996b48d9588045c42677d6b2ace4410ad40
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport Extra" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-extra.png",V Sport Extra
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-extra/playlist.m3u8?token=5d30b2d623cd17ee44ca52359a2a953aab59040e1c24a68b851467921c00b1fe.1775368836.610409aeedeb604672193a4108945803.50556f26f14973202eb3db7e2cb29e4d.a12ad55a3931456b04ddf0dd1191d78e&signature=eb8b53d2d0e32a6172b0fbd965f84ccfd216fc0c3a0bcdf44cb0dffd48e53f58
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport Football" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-football.png",V Sport Football
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-football/playlist.m3u8?token=e7536e06c0c60bdc9fe221a94927801aec01ed3a2da615140b48e9ab18fb414e.1775368836.ffcdf4a83cfd05f3cee0769e262523f0.6780395b7d4f008c6c9696ff781f7dfb.a74f681a2dfccdc4ecf797b835e971e6&signature=3a278faa9d262041efd75351f7fef17bc2ef3c6036c3cd08a4694323d6cea259
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport Motor" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-motor.png",V Sport Motor
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-motor/playlist.m3u8?token=d0a12ce131376430b2fd460735f566c2d996ee226034735047f1de6d7916f0dd.1775368837.2f420e6bae9d11259c33c9580cadb611.5fe43f0d3285d8a1094911974c24f3d2.72bb449052bcd7ed1af432adaf9fbff8&signature=6ab7858bdd61d94e1629e1135ad8b9244e7027e8e52c6583b155247be856bed5
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport Premium" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-premium.png",V Sport Premium
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-premium/playlist.m3u8?token=dda6933906ad887a38616fd7c7513d30006d0c8ae0fde7152adec743bce368a9.1775368837.1cbe69a144d33d691dffb30f8626ba15.8e93edae75b843b0c6e8914817bc0e8c.2b3f9e4ed5f6ec66e110e06cc5510ed2&signature=e5ae3940921eaa7db3651df31c5667e5afeb7ff1967a4ec88c398ef39b4b1bf6
+#EXTINF:-1 tvg-id="se" tvg-name="V Sport Ultra" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/sweden/v-sport-ultra.png",V Sport Ultra
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/se-v-sport-ultra/playlist.m3u8?token=14dc52754854af82d8826cec1a8091b181311ba3253605edc404c9e7edd56670.1775368838.5da39b3965959599fc1664227b0c3759.cda9bd11845c5de1f2bd66a6c0fdd235.e849d161ca2bfb3f0d189a8cc7197974&signature=ae5a5560d89fa4a26e9d8ecf4322347f7508652a92370fe5736fe558ffe4dd66
+#EXTINF:-1 tvg-id="br" tvg-name="ESPN" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/espn.svg",ESPN
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-espn/playlist.m3u8?token=6f2e2d7940d182664786a390464ac3597632824fa3e3249020c112ddd12c109c.1775368838.3ee715c37c840f92ffcc9a9bd12e1ed8.7b0e32cb67b93c80ded51a7d012a937a.adecf54edde49f1b603664995a325beb&signature=1cba348d6cc7f1d79b20568f801368a61257b1cfdb53f0e50ab918498ae3c5b5
+#EXTINF:-1 tvg-id="br" tvg-name="ESPN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/espn-2.svg",ESPN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-espn-2/playlist.m3u8?token=28ca70d2536aaa3874c8d72c19d035fd9a2f17e077baa6cefb6406780a9c9edb.1775368839.0964fa4ebe8c458ef7e9f7d3abdd3d00.37a990326de0cdea08900eec97c34339.9f7d625201c23e9d733f08b0d731834c&signature=d5cbbd84e6ecc3bf010c62c05a10702352d4d5f9c50ffe64a6325979e17586a8
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-2/playlist.m3u8?token=f8e032b6c28e8aa25b81b11f48d6ee40c60995ad0727fbad16b7b92f78213d9d.1775368839.d0bffee5c1327d0aa64684f42c131acf.76c27d0b91466a0fb4ae85e8ffc82b6a.a8b000de2cbb79cdf0d70c4351ded751&signature=70a06afe4be1e41130965d4d3f58290d6140cddfcb8217381a196b372d2e7928
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-3/playlist.m3u8?token=1038c97075a2fec365f11b13f8635f372f83e3d4158accf51da1c197c7ba82d7.1775368840.c0f2a61cd63fa817f320837dd7c5741c.907893e4327b2bb64e0edd659ff26aea.784a93e85507adfa669fa4e7ea95dc9e&signature=0394e64432a2cf299dd06d821fc02b4189723e1b9794fb22e6326214f0e7ff75
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-4/playlist.m3u8?token=ca7959f6f13f18cded3fe85e6b623cd36da8369541a4f5017a7b67a24715d171.1775368840.12521b1fd567719aaade72a94d25d834.fdf84afe35e9b952ee5f193a190f81de.70c35844d2b63253c9637b6738d8e0f6&signature=d3266f0c3aa1ab728e20a2db3e6047679cabb2b10542fdf2195f321247b683a8
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-5/playlist.m3u8?token=8a219241276dba9b5d8be48506eb6c4851b17a8548f7f05372cfc4e34b3ea6f8.1775368840.2bd00be4be8a7763a2e86f1a7b797fbe.2e96f58c8d3dba090b7a40505f82ec8a.0174de4e58689851dfceb8ebe0e50f6b&signature=12dffda8104f30558b84e9e2535387b98a88f361c9a358fc04a929440c0c3cc8
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-6/playlist.m3u8?token=a265eec9a3c1ab4c8d0637aef20204263a3034e6e820baca990380a4a1cd40d1.1775368841.113c58b0c9bdb09f9dab268fde70d6dd.12d3cdeb130eab269c7237051d76ff19.29c30e913ffade523749214df279e9a6&signature=71a4ad495f1503e8306891adb76040e80f36502f27de93e3c4f36f2d19b676f5
+#EXTINF:-1 tvg-id="br" tvg-name="Premiere 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/premiere.svg",Premiere 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-premiere-7/playlist.m3u8?token=f722543fc77144e4b90538b39b6019946213f5839bf4beed9e341d88829c95e2.1775368841.d8387b35482f017dff9469b0db9f40bf.523edad97df45260c3dc0e86ce50bb5a.6b984f19f661aa13c80367abe7fe9227&signature=f3e4b97ad60667e476efef3b46190b4dc7987376f44b97e07290ada41673c456
+#EXTINF:-1 tvg-id="br" tvg-name="SporTV 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/sportv-1.png",SporTV 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-sportv-1/playlist.m3u8?token=614f41fed3591939398d896e6048ce5f13176f914d01a61ad7f1ed2f4e54ac9f.1775368842.8b5f79dd89c6c547193bdd0b16755856.68808793f606f25cbab77a758f5a7118.d417bb7767af1892449902fb2b5420aa&signature=af4c310b0203b025510c5facb9bd63233fd43f94cdb97dd1e34508c1aa577738
+#EXTINF:-1 tvg-id="br" tvg-name="SporTV 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/brazil/sportv-2.png",SporTV 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/br-sportv-2/playlist.m3u8?token=5f2535307b06d1427c9bf0341cb1f6ebc533607b336a8ad5d34ccf285f659dea.1775368842.ccd43ea09282ebb5ee1e8e2e9430fea9.e58edd746fd0d896b519fb6b0c229e8a.128feef6475c23bf61b6cc866ce90412&signature=816ffd75b91369c39a9e2c916e2e418ffc62166e91ac35abf1de4871c114cae4
+#EXTINF:-1 tvg-id="ar" tvg-name="ESPN" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/espn.svg",ESPN
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-espn/playlist.m3u8?token=c70d0773f58e28c3b84ae58467b4ff778148602f635ba870210644bd8ab23705.1775368843.d9d6fd0b9ab64c32f1f048815be28746.8e62d32ecfcce9e59f77faace1742e67.99d5c4563f7201a5e533ed9ef6c97528&signature=6ce87517f437b536ac2a1edfd3de6f70d891c526a17627e717efa9380998eb4e
+#EXTINF:-1 tvg-id="ar" tvg-name="ESPN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/espn-2.svg",ESPN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-espn-2/playlist.m3u8?token=69cf04f2d4f42174bd0dff37c5810daf900ee73ffad9f6ff439c4494bc240e7b.1775368843.8e96c897b52b8f394f0c24865b5a0884.dfde6a8c1d2e4f62d0ed76420720c0f4.b5bf4a02c0c82b33aaa5cdff34df5ff2&signature=a807ab85e93f8f30c39a0bf16b756fd6a7ce5b5873cabf3fa06d61a4f6e18817
+#EXTINF:-1 tvg-id="ar" tvg-name="ESPN 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/espn-3.svg",ESPN 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-espn-3/playlist.m3u8?token=f90f2d9450a8f8cf303083a9eaa1865705980c90da09a4602baa5f01089d1780.1775368844.ac366f7cfea0eb14caa3cb1118dc8411.04cbd7d447ee03a565c41704d71f6f6e.f78f715897b9be6c03d901bdceca5e93&signature=63a43591b9c3b168d92f586ced086c78d75cb03dbbe228c6416f43d0d1c10a0a
+#EXTINF:-1 tvg-id="ar" tvg-name="ESPN Premium" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/espn-premium.svg",ESPN Premium
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-espn-premium/playlist.m3u8?token=2c284aba09ffef83e430b0be4ec9d6c0ae97adc12dee2d44fb7f7801fc75463e.1775368844.fef25192edaadd2bbb294da762624e2e.ab8a944ba2e93ac18f6d6c552b1ee8fe.7aa66a698695a0da85201ee0f79bd971&signature=d0103965303deb776a4bd2afe97961211e1b9636183315d17f1000123faa6b23
+#EXTINF:-1 tvg-id="ar" tvg-name="FOX Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/fox-sports.svg",FOX Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-fox-sports/playlist.m3u8?token=0efbdfe3fd853519c741cad0a91b346d24c44c614d1db06fcfff7bdb25025261.1775368844.80152aae04e92a8b41e04683ce9f1d88.2d64d860385839f0ccfab35ace797a72.daf5bc35a5b780405f10640a85584909&signature=dc181f3abc19ceef522d6118ea8bd0284bddc2e45dca773cd27ed643f8c74788
+#EXTINF:-1 tvg-id="ar" tvg-name="FOX Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/fox-sports-2.svg",FOX Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-fox-sports-2/playlist.m3u8?token=e9d4aa5ed88c94d377b36677c8a8bf9eb10f12cb9004a99355951599a251ba86.1775368845.360f3848ab99eba80f670c422e995f23.545dfa37292e23112ad232d6c206fd13.3db9f203286cf8404c882e65b240380d&signature=1249847bed9122259ab3630c18c5a2ad82a6e6cf7eadd4ca210baf007132b80c
+#EXTINF:-1 tvg-id="ar" tvg-name="FOX Sports 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/fox-sports-3.svg",FOX Sports 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-fox-sports-3/playlist.m3u8?token=e85c24e264c6d728b88a7880c1645c9e80a170a76be1c61116f93bab01423952.1775368845.5460bbc45739251fa8adc202b18ae9fb.0cb45c7d6d3141025e8f8dbc09544bf8.09b68c80ca5223d1e09f434d87c1b4c8&signature=d531d5bcd8059fc7b6e87dab65c20689983d66d4fadb5e50dc88452840a8b4b7
+#EXTINF:-1 tvg-id="ar" tvg-name="TNT Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/tnt-sports.png",TNT Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-tnt-sports/playlist.m3u8?token=8730826cf2f8f7e034a6780a6df25a184aab1a130ffb7990aa201b52ed07ffe0.1775368846.496595f3630d3805081c8033aa08a822.4e5ec9a25c73ab8afde79966aae896bf.f0b45cea69d38653c4af76bbea1ce831&signature=4bdb9f6c9a3ae0b364a8c9cd865c7f02b96c6d165a0e168337bd3484e088b19d
+#EXTINF:-1 tvg-id="ar" tvg-name="Tyc Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/argentina/tyc-sports.svg",Tyc Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ar-tyc-sports/playlist.m3u8?token=025a2e20396114d10d0020b7e1394e8c80066bc58bb7dd62798a01bc36bd328c.1775368846.1ec2462dcb25ef3a12509c21625c4537.4e1c9af71eac7ed603c00ae1651abb11.a68ec4e85fa23bde385e9ee334ae6c26&signature=c27a3da70b109ea8d6590beab4aea9c1dee5b4ca9ce83eaf94363a80627ee0ac
+#EXTINF:-1 tvg-id="mx" tvg-name="ESPN" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/espn.svg",ESPN
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-espn/playlist.m3u8?token=911ab9b008599a8e9327fa0ea2d2fea934e5b6054e5b5337bcb3a1dea04ed0b3.1775368847.fe9603bba46f669ef98e2a768578e4a7.72d0e3a481e5ca96ee323856707e8488.03cfd25491973825599290bdf82f217c&signature=ee66958a9a7ab70ed87055eef7cd41e47facc9e04d1d81401c9fbfe7c61b3ba4
+#EXTINF:-1 tvg-id="mx" tvg-name="ESPN 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/espn-2.svg",ESPN 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-espn-2/playlist.m3u8?token=6e0de2f248cba2fdf02cbc6b7d40b596fb77e9dd043dbc38222291307b8cd7e3.1775368847.84948004d92cf2931a97b0d1fbbc3989.edde6a559d81761ec9480ec8816c44dc.36faaf642acec6e62b3df8b2ab9c98ed&signature=19c28a9f213e9a3a59574940536d30d82644470fb061d047cc78a93a25ef34fe
+#EXTINF:-1 tvg-id="mx" tvg-name="ESPN 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/espn-3.svg",ESPN 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-espn-3/playlist.m3u8?token=38353578d25a1a263369a278789a2eb7bbfdbbb2aa8cffe1ac3cb9f05eecde31.1775368848.4d2bdd5c1bc29bd982507a5eae306e22.7ce963abbfda8acfc91a6d0976e7aec5.732c9156da2172f3c698e1accde1a335&signature=9b65a9a80ec77518f4c8c841379ef01c6a5b563bfb21093a5a503a1e4485adb9
+#EXTINF:-1 tvg-id="mx" tvg-name="FOX Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/fox-sports.svg",FOX Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-fox-sports/playlist.m3u8?token=b2f7c8a181edc4e3eb9bac006afb8191674d44a4cdd5e71aa674016f23858ab0.1775368848.5437c36f73c883f471ae00764f5b0603.1de38073bf2858fdbd23703ad33a7ee7.0a40444d07f1de5398fabc63fb039eb1&signature=169fccddc8414ae040941724d1872fcd719e5adfbb088032299da47e3253684e
+#EXTINF:-1 tvg-id="mx" tvg-name="FOX Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/fox-sports-2.svg",FOX Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-fox-sports-2/playlist.m3u8?token=b58f3534604585c8622295683f5845957713724ef870a61c0b2ca9c8a84abd64.1775368849.e4e31a6b1129a9738529cb00e413e91b.1432be7de59c88792b14df703cad265a.796eb1ba9e2a620541a1bab1973db235&signature=f4701d25f350dd62926b238728e6b1d5f064448e457ab8ee36c21a37eccf5471
+#EXTINF:-1 tvg-id="mx" tvg-name="FOX Sports 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/fox-sports-3.svg",FOX Sports 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-fox-sports-3/playlist.m3u8?token=1ea1a829d510b06b446d129b454fe9c70f4188eb8df287e5f280eb7224dde53a.1775368849.ffd8e5222f488af44667bc7b81d28645.a9d4200f636245741541e99de7e3fe86.bdd90d8f1063b12fbc70fa658a47c45d&signature=c896f765550c6df52786eb797d0969dc258a8ef8d05040e5608ba5d1c111f707
+#EXTINF:-1 tvg-id="mx" tvg-name="FOX Sports Premium" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/mexico/fox-sports-premium.webp",FOX Sports Premium
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/mx-fox-sports-premium/playlist.m3u8?token=9b3163c54aae2fe523fcf6cebb10a331b6bf4d9aabfc04e426304c66d9a3ab1e.1775368849.69cfba68d49f6ea27f3e392c8b7f6f23.59b2d7b0f54755343925b173c23a1f9d.c22dbae9948daf9e78863fb2913f5ea7&signature=7d2d9b5efc10f8707a5e3d8602dcce0c21e343a86474a3f1032131ff9e4eb99d
+#EXTINF:-1 tvg-id="ro" tvg-name="Digi Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/digi-sport-1.png",Digi Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-digi-sport-1/playlist.m3u8?token=d069d9cc2640196b939413bea4ec391e7c01f66e787d46a8ac4e514cc2451234.1775368850.385d5bfa57702a40182db333a75a833c.20f77c2a31493e05fcdbb86f4548c8ce.b152b1d9345d97766a5a9c9c034b6ed9&signature=2e80c2a55639a38a6807230f43588fde893d0f2bd7012dbc1df156512c93695c
+#EXTINF:-1 tvg-id="ro" tvg-name="Digi Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/digi-sport-2.png",Digi Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-digi-sport-2/playlist.m3u8?token=b55861ffc6e6b56aa5e4b67004ad56e2d51ffd5e2b0f333b3825680fad1a0fec.1775368850.124eb5a07d67cb2d9e6a5fd659c3e9e0.435364ee28e7ad80a1b097d3756c1a89.2794c85221f56107f1dee982248661b1&signature=66533ba6a64b5bf45b8f1f7dd68e06bbfdaa8bc37ae5586c0bcb70c41d4fbaa9
+#EXTINF:-1 tvg-id="ro" tvg-name="Digi Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/digi-sport-3.png",Digi Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-digi-sport-3/playlist.m3u8?token=0cddc831980c4fa0ab536d82467a6a9e2dff18bd41376ce457796f887513ab38.1775368851.17318a9a4b098e803c283224d4f0b376.13efa18c4aea7ed919e35ab871628b3d.9ce3fe6753c82c3ac3ebdd892a23fb14&signature=6ea2ab5ffc84cfe1cc77e3c4b3d4baf2f30bbcfdef2f16e16567ffeb6a71f7dd
+#EXTINF:-1 tvg-id="ro" tvg-name="Digi Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/digi-sport-4.png",Digi Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-digi-sport-4/playlist.m3u8?token=607ab0eea8821c7de3d90de380fe8e4075a5a6cb7951277c5491b95c3834f5bb.1775368851.e3b83e570aee21e04a174a21900bbf0b.95d77e14c2069a3fe94269e5f469927b.6656673c9e0ce6d886baf4ad610a37c5&signature=be5765192bbd4dc45fab2f48a4a82ab8581981d80f579f74ce3cdbfc2dbde57e
+#EXTINF:-1 tvg-id="ro" tvg-name="Prima Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/prima-sport-1.svg",Prima Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-prima-sport-1/playlist.m3u8?token=a5d79cb3b1b7b11a8eabcb2398cc29f667b2ac1b4007a76fd1310a67ae42c954.1775368852.049104782fcd284d646ecfc2cbb0ff47.5e9ffa2a72026ff705224b2f09254d6b.7ce36f2477f90bccb4784f145202dd67&signature=c34435e5322dec45979946b958d2046ef050fffc65a1ddc6bd36cbf2356e256d
+#EXTINF:-1 tvg-id="ro" tvg-name="Prima Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/prima-sport-2.svg",Prima Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-prima-sport-2/playlist.m3u8?token=4c28ad0680c25f37c0de13d283eadbd92fde85f3f49d1f21936018a3012fb67d.1775368852.68be7344822605f9ca24a65cbe2c290c.8a8fc1da1e1c093b105b6d33f1cdbf9d.56bbbd6c3120de686d7923175a0d96ce&signature=3db97318d14eca3faa6b683f17a81c2f12349f023a02f80d4dde00d557709568
+#EXTINF:-1 tvg-id="ro" tvg-name="Prima Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/prima-sport-3.svg",Prima Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-prima-sport-3/playlist.m3u8?token=4585a845bad7b38683410b75de6df7b62f2d223525f8432ef0843fa96dbb9889.1775368853.5c4e7ee39bd553e9ea1ccbc9b0540beb.3828be5f49279a3799ef0c15daef0813.0d8f96b6b317707724e5e026267e9b7f&signature=a17515299c4038b028d312f6fae04bc7815d2022977b2f9b62475f2c63080d70
+#EXTINF:-1 tvg-id="ro" tvg-name="Prima Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/romania/prima-sport-4.svg",Prima Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ro-prima-sport-4/playlist.m3u8?token=80e7e1286a52e9cecf03f9477f412fe0eda80d9066dd44a05735377571ce38f4.1775368853.0950fa29fb488b6afb26b9fc33387ecc.fb4244385cfcd3375394a85c0fe5e544.2c7acb3c4e9a926beb8c69c4054afbb2&signature=e0d9ac5854fd88388f10bf94bdb161af57e5458c9b247079c43703fb4bbdac68
+#EXTINF:-1 tvg-id="tr" tvg-name="beIN SPORTS 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/turkey/bein-sports-1.webp",beIN SPORTS 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/tr-bein-sports-1/playlist.m3u8?token=691c88c04083c7779b84e409bad5c72f6214b9501230febefbbd04a982dec95e.1775368854.c5f430dc291f102313b8c8810679d4d7.dc57dd490ed82101abbf1e40d4d278a6.32e7f644a58716685e66a9e4ed55bb4a&signature=7766fb032e271d39223518672047ef7b824d5f41260bfa4282f1d339e62ca4a2
+#EXTINF:-1 tvg-id="tr" tvg-name="beIN SPORTS 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/turkey/bein-sports-2.svg",beIN SPORTS 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/tr-bein-sports-2/playlist.m3u8?token=e4ef99c369e3d17178065e9033eafb65ecd7902dc75e223ab9239e78647c7c75.1775368854.24b965a361f5f29f5d0755fe6b8c2b1b.2d23e92670435b26eebd9ae5b3d09791.93b09f7b43e0047f113d4fe2549005aa&signature=6c7b653fe36da2a77e7d71f07af333af73e271ec9c59559161a18c1eb945ade8
+#EXTINF:-1 tvg-id="tr" tvg-name="beIN SPORTS 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/turkey/bein-sports-3.webp",beIN SPORTS 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/tr-bein-sports-3/playlist.m3u8?token=492a42315e23ae9901097f2a870c5b0823c3d8781ae1b34810e80fe9a20222a8.1775368855.acbc264b5c71b20f0e173916396a5bb7.54e23f3bd458d35a46f4e8385b557510.44b3fb4ffc421b8d891f46e5b7439250&signature=9f7a9c2c5cb54e56aa8241455db691f817e5262be6a72a476cf5a0c53b8fd202
+#EXTINF:-1 tvg-id="tr" tvg-name="beIN SPORTS 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/turkey/bein-sports-4.svg",beIN SPORTS 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/tr-bein-sports-4/playlist.m3u8?token=ff6acd0be271e85acae621f5d2db07febc4e111df52d1afb08980c280d68008a.1775368855.d80065ef4f71a91f026bfe3a60081d53.a5bf2075f88fd3a4f4bd303476a0bd22.d775e7f964625f00eff20163f6135598&signature=f421aa5bd28731afe02be5531971f18bfa5c765b9bb54f1b0ba51b26758d0a9a
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-1.png",Sport 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-1/playlist.m3u8?token=393b8d79118e6c152a5573248f2eef614fb38a8d68e3e3ff8daa18a3c7dc2c38.1775368855.4cd7d0fb5dcb79e3c49bd697ad7a2ef8.4d8a7a46176e6a3449134390d3b6121e.861141235bec6d59b2e6efdd80901141&signature=b198287b93c14e7ed49acf090f2572d991f34d618a60b543e3bc60b1dd9912e6
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-2.png",Sport 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-2/playlist.m3u8?token=10912c5eb04dac01e41d7bd5b3af0d9dd61b4e6d0e47d4d5c0f3e786e3ced110.1775368856.d0c054f7dff4b158b1b7545559e4b95a.48a60b2fff381e40aa0f502a53fb6900.b6a5a7da527e082fbdc4b386a17d83f9&signature=2cc61279833d1687a318bae9936d17d650ba6224911d745e000b0c40c45ea4eb
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-3.png",Sport 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-3/playlist.m3u8?token=36cc6c508104837c764cdf9b0916afc69cf6be7bdb22b7598fb69d59c91b3fe8.1775368856.6b8e59b83e2586503f283baee7a9df1b.0294af04fb5ff12690c30cc7946e6408.71c4c7b2dbd6c153941f73add2a77b4c&signature=8b52255a10010fa85d55dc08464955e920b96c45ef218f0edadbdc52da20929d
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-4.png",Sport 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-4/playlist.m3u8?token=6be11fe3a6dad41f0715745f06647855262434b2b18a926dd60bfd12177fc3fc.1775368857.4b3329dd958afdd03411f912e3052817.03c089d790af9194d94556c126d6766c.906c22cf4eaa92dcd0fb9b110983e68b&signature=72cd6786f23b492c74b61df54985e19368091afce6ee1bda97167283aef55a44
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-5.webp",Sport 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-5/playlist.m3u8?token=ab208fac8767d1542252dbc4e0cd0a27ac7c0a908bb5f00c3b6eb99338b03503.1775368857.fe8b62e01df5fa008be4003f506a5717.cb8f637ae54a33870554d06c1b066107.d72fce8a9860092de42f8cf33cc2a968&signature=469196b4878465ca4e62e4bea037c7fd3e362273c7318dca04972cf5165701e1
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 5 Gold" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-5-gold.png",Sport 5 Gold
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-5-gold/playlist.m3u8?token=90e774f353e34f7c30fbe2ef0ee981188cab282754e0f1a15ec29f11679e3ca8.1775368858.551045c40f4222ac0b5f267fba2347e3.d2308b3a72184a21c506e5a099b1b40a.a4a4d523864cb9b827806fa92bf3d425&signature=da353c16b2fcfd2d1e1532cc3bc47bbd6b5f97a2ed5386f0124c3c0af2aca9f5
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 5 Live" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-5-live.png",Sport 5 Live
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-5-live/playlist.m3u8?token=3fc58c9b885f0cbd4a2c3c6376536253a3b0acaaea9f841ee5edebf3ba66720a.1775368858.4f194eb31b5065a3fe87aead5c8bc304.550f24605550b71eb173753d9ce060f3.1d007273e960590721949932abb56553&signature=5ca292c56370bdbebc1c1ef4db3195c8ea8fba9241128110c6b1151092b51372
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 5 Plus" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-5-plus.png",Sport 5 Plus
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-5-plus/playlist.m3u8?token=9ad7bef68871e9da45b115039f3b141a727e50e0fc1f28f47972c99fa136a43d.1775368859.42b07072acc815b36185074f67e97be3.9643b1422dce7e51d4babff7d403c095.98d6a76cbf9bdfb80f6ced37d28c8e34&signature=84ec9d79f24a421c7eb23c62f1147094c4ec36602156045268154198438451b0
+#EXTINF:-1 tvg-id="il" tvg-name="Sport 5 Stars" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/israel/sport-5-stars.png",Sport 5 Stars
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/il-sport-5-stars/playlist.m3u8?token=f8a71704d274235d8fd7f6c59f6295a3949575fd0ae1797b01f9357641df2b68.1775368859.9761244b3e9091589117e35c7a1d1591.d9caf4c023f082a4d1dd8a6d41a7135f.d16a317bfd633bcabf9f605f5eb9b8ca&signature=06141d30896de5214036a01f1e9ff546a4b8eeaf379f7ccb4c7e3bebc5f71d69
+#EXTINF:-1 tvg-id="eg" tvg-name="ON Time Sports" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/egypt/on-time-sport.webp",ON Time Sports
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/eg-on-time-sports/playlist.m3u8?token=cef69b1c0f0a68313219dcf2213f1f7be279b973acc201ca5373ed91e347402b.1775368860.9322c36d8d0326c90c35107f44b72aad.519a543bf553619a4e43f5ceb3f43003.e7d2021a87c06eaffa656ee4437660c4&signature=9aaebb6150242bef1c428fe599f951075cf5198902f380f6c125467c27717b83
+#EXTINF:-1 tvg-id="ae" tvg-name="Abu Dhabi Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/dubai/abu-dhabi-sports.png",Abu Dhabi Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ae-abu-dhabi-sports-1/playlist.m3u8?token=5094e26cb38e9723d6b8d23392b63a0941d53b7c63648b453cbd62f39c8b9b3b.1775368860.f5b99c2a72a3dd241f02ddeaa9c4b79b.5dbfd1855b01ce1035cb7a4c8094fcea.c9b07672e8d8cfdf4ab49a6731592660&signature=4b0c22d0cee610ce751815daee85e27c389b33c58407f01356ababf2cd379ba7
+#EXTINF:-1 tvg-id="ae" tvg-name="Starzplay Sports 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/dubai/starzplay-sports-1.svg",Starzplay Sports 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ae-starzplay-sports-1/playlist.m3u8?token=cf4c705c0263eecafcfd038f3d8b2043989a39c81af68b9e2cfb608a2cf6a846.1775368860.5f561551a8ce57c57fae89ca6976da5a.d280b4c695490b718410abf13fb839ba.6f6ea7a86e6d35762b8a59530683477f&signature=94d49da0e0e8d3de7ff74d388303423f85b4385daa462d6cc9ceca2147f45387
+#EXTINF:-1 tvg-id="ae" tvg-name="Starzplay Sports 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/dubai/starzplay-sports-2.svg",Starzplay Sports 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/ae-starzplay-sports-2/playlist.m3u8?token=6b3e89e18ab48d40eaafc9e37394d5836e215b57b039488b2c6a479766391ab3.1775368861.fcbdff80617f8334b3b084a9857db151.5e6c87d8787e93db3a227b04f3a4adeb.b50b8995d633f86f4fdcc3596684252f&signature=4ad22343a5d2aec17826cf5ed0f30f7cf411f601471871c897ccead17b4673e1
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-1.webp",beIN SPORTS 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-1/playlist.m3u8?token=abdec2c882a219838fdb058c43f1b909971ea08333a830a17c61bb00a4453e3f.1775368861.f57e2e91e4faa041db643232a5a57098.199960f2447d689dbdf5d023ddcaaeac.d2994b4921a075eedaca435c4ee801c4&signature=f1722eba6e40e81b4cb6cb2cf672280e1632123f34bb9d609ec26bb5c054d272
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 2" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-2.svg",beIN SPORTS 2
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-2/playlist.m3u8?token=780ff17033bcf83a4ed46c7edee4e47911532a42406c22fcd67dcb39e0cd521e.1775368862.a002901a2697343fb1044b2322742775.dc9dd4d41cdc2f4caec119f338c20bed.dbe9ece8ce2dd26d5d123d582d740c74&signature=e79db1de57996aca4f03484ba7a1c5c07f27c728c60120ce03569631e29f0104
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 3" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-3.webp",beIN SPORTS 3
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-3/playlist.m3u8?token=36fbb9f3096e142d27bb4df971b40b49fd95ed9afe7f436833d4e1bc965e6d3f.1775368862.564c31063ba8b6a59dd5cc4a476fe4ba.a20b845502a783812f1481e8fb09c980.fa3ba068df28ef3780b4668c71d74767&signature=cc72d0c0765f9283949daaacaf91f2010686bf01e46387416adbf1c8ac8d715f
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 4" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-4.svg",beIN SPORTS 4
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-4/playlist.m3u8?token=8bbd7f2883a52fff4335041abfbe16822fd12ccedd6f2f7b321918fdd8157b86.1775368863.55c87882d9360d677720e988e675e256.4b476b9e4082dd52e157b4d7e161b4fb.a99482a768a394f2385c0ba3e908efeb&signature=ed1587d89947900ec7ba6bab37a26dccb8dd79d87ebbf1cd2ef7157294234eed
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 5" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-5.svg",beIN SPORTS 5
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-5/playlist.m3u8?token=aadb71122ddae017d642415f5d47d835ff61fb933a398d34514b00ee221aea09.1775368863.1ecc48700b8b6c89473c32ed474519f7.01424cd5cf2dc1afbd8ea11c6ac58668.38b1240f3caaf25cbf7196d74313c4ef&signature=08a361c7a686a655266b50cf50b170911e4619a7253e1564288fe05da3ef8eb1
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 6" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-6.svg",beIN SPORTS 6
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-6/playlist.m3u8?token=f10d9356f5efcbb7ff71fc4ee7424db0437d6aa2a380126f6c9932ef39526970.1775368864.4f5d186fa6731b5eb4ba9991ac41ea16.38a1bb2d1a85c90f69c60bacc0140050.950f1cd4e14e9ec92680a3d37675f04c&signature=e1a1cca1c06f16b0129b4da3e64334e684d4c21d26e3f04afb8d7568727f7f96
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 7" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-7.svg",beIN SPORTS 7
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-7/playlist.m3u8?token=3492c09c860719b5b31e8129f2157fce9243722f883b5c333782381f3c2e7e95.1775368864.d50f0337d5da13f8bda9ab008eb267b0.a4d4ea04d06e1997c11769896664826a.960994534f7b65b5556e5b165a11793b&signature=63c71b7e65f07abf4e066924113a04ff2c2d62b88b9d4742fe498ece12fd13d9
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 8" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-8.svg",beIN SPORTS 8
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-8/playlist.m3u8?token=66d3d223f49f01daf690758854f5e42cf71ed6e388ff8e3bed5fbc0bfd341ef0.1775368864.46119ed47db8d5990e2003f963e49b0c.8b234b0d13be55afc0426d75ff707f3a.cd95777f7c4d05cdc82b94cedf37b059&signature=15e51fa4553fe14d899288965b6de6326b70ef2e640b797ba2201b1c5a369004
+#EXTINF:-1 tvg-id="sa" tvg-name="beIN SPORTS 9" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/saudi-arabia/bein-sports-9.svg",beIN SPORTS 9
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/sa-bein-sports-9/playlist.m3u8?token=511c1e25f4f562c5d37bea3ebfdc7ad009f27a381d38cf37ba4eb08332767224.1775368865.cf6fac51a23208782b19da9b18069da8.e2d11e3e1299853058c92fd9afbfd19a.a6fdcd4175e06a897ed250e459a39756&signature=d3f22c96d784d394000d1cb4bbf40f879a6aa85c1c4e7a9d1e4f27400b913415
+#EXTINF:-1 tvg-id="in" tvg-name="SONY TEN 1" tvg-logo="https://api.cdn-live.tv/api/v1/channels/images6318/india/sony-sports-ten-1.webp",SONY TEN 1
+#EXTVLCOPT:http-referrer=https://edge.cdn-live.ru/
+https://edge.cdn-live.ru/secure/api/v1/in-sony-ten-1/playlist.m3u8?token=e0ecb8feac9fa9924b4b1bafdc965ced08d7820cb80ae5b66abab701ba37f98d.1775368865.d8f095195ec47651dd3f4426775f0f20.4a0db5b4ebfc2383c0128cd67e075121.13a00dd109d79f14a20365d51d6538ae&signature=b7a9b10a75c47b3d60fddf17403269f0c533ebf909c876b5deaf52dcc9c5ab2d
